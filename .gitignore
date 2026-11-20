@@ -29,7 +29,8 @@ data/firm_years_raw.csv.gz
 paper/*.cls
 paper/*.bst
 
-# LaTeX build files
+# LaTeX build files (the finished paper is committed as paper.pdf at the top level)
+paper/paper.pdf
 paper/*.aux
 paper/*.log
 paper/*.out

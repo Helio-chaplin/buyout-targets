@@ -257,9 +257,10 @@ is the date of the merger agreement printed in the filing, found for
 
 \begin{figure}[tbhp]
 \centering
-\includegraphics[width=0.7\textwidth]{fig1_deals_per_year}
+\includegraphics[width=0.65\textwidth]{fig1_deals_per_year}
 \caption{Buyouts of US-listed companies by year of announcement and type of buyer.
-Source: SEC merger filings, own classification.}
+What to see: between about 20 and 50 deals a year, with no trend. Source: SEC merger
+filings, own classification.}
 \label{fig:deals}
 \end{figure}
 
@@ -330,9 +331,6 @@ The sponsor list grew from about 40 to \nSponsors{} names and three more form
 types were searched, to catch more deals. Deals run to October 2026, not 2024. The
 proposal said the labels would be checked by hand. They were checked by reading
 the filings, but the reading was done by an AI assistant (\cref{sec:tools}).
-% HELIO: once you have checked data/review/spot_check_sample.csv yourself, add one
-% sentence here with your result, for example: "I then checked a random sample of
-% 25 deals against the filings myself and found no error."
 Two pieces of work were not in the proposal and were needed to keep the test
 honest: the point-in-time statements and the prices of delisted shares. For the
 credit spread I use the Baa spread, because FRED now serves the high-yield spread
@@ -389,10 +387,11 @@ almost vanish among the largest (\sizeRateHigh{}\%).
 
 \begin{figure}[tbhp]
 \centering
-\includegraphics[width=0.92\textwidth]{fig2_targets_vs_others}
+\includegraphics[width=0.88\textwidth]{fig2_targets_vs_others}
 \caption{Left: mean of each ratio for targets minus the mean for other companies,
 in standard deviations. Right: share of companies that become a target within a
-year, by size group. Cohorts 2012 to 2025.}
+year, by size group. Cohorts 2012 to 2025. What to see: no single ratio separates
+targets well (left), and buyouts peak among mid-sized companies (right).}
 \label{fig:profile}
 \end{figure}
 
@@ -413,7 +412,8 @@ loss-making, research-heavy group. They do not tell where they are.
 \centering
 \includegraphics[width=0.54\textwidth]{fig3_pca}
 \caption{Company-years on the first two principal components of the thirteen
-ratios. Grey: a random sample of 4,000 non-targets. Blue: all targets.}
+ratios. Grey: a random sample of 4,000 non-targets. Blue: all targets. What to see:
+the targets lie inside the cloud, not apart from it.}
 \label{fig:pca}
 \end{figure}
 
@@ -470,7 +470,9 @@ and merge after that.
 \centering
 \includegraphics[width=0.66\textwidth]{fig4_gains}
 \caption{Share of all targets found within the best-ranked $x$ per cent of
-companies, pooled over the test cohorts 2016 to 2025.}
+companies, pooled over the test cohorts 2016 to 2025. What to see: the learned
+models rise far above random picking, and logistic regression lags the others at
+the far left, where the top-50 lists are.}
 \label{fig:gains}
 \end{figure}
 
@@ -489,10 +491,11 @@ finance. A linear score cannot say ``in between''. A tree can.
 
 \begin{figure}[tbhp]
 \centering
-\includegraphics[width=0.92\textwidth]{fig5_importance}
+\includegraphics[width=0.86\textwidth]{fig5_importance}
 \caption{Left: coefficients of the logistic regression fitted on cohorts 2012 to
 2024, per standard deviation of each ratio. Right: fall in ROC-AUC when one input
-of the boosting model is shuffled within a test year, averaged over test years.}
+of the boosting model is shuffled within a test year, averaged over test years.
+What to see: industry, profit and size carry the boosting model.}
 \label{fig:importance}
 \end{figure}
 
@@ -539,9 +542,10 @@ ten-year strategies (50 random names a year from the universe) that earned less.
 
 \begin{figure}[tbhp]
 \centering
-\includegraphics[width=0.72\textwidth]{fig6_backtest}
+\includegraphics[width=0.68\textwidth]{fig6_backtest}
 \caption{Value of \$1 invested on 30 June 2016. The grey band covers the 5th to
-95th percentile of random 50-stock portfolios from the same universe.}
+95th percentile of random 50-stock portfolios from the same universe. What to see:
+the model portfolios end inside the band, close to the universe.}
 \label{fig:backtest}
 \end{figure}
 
@@ -604,9 +608,11 @@ companies), and its outcome will be known on 30 June 2027.
 \appendix
 \section{Declaration of tools used}
 \label{sec:tools}
-\textbf{Claude (Anthropic), an AI assistant}, used through the Claude app between
-September and November 2026 (model identifier shown by the app:
-\texttt{claude-fable-5-2}). It was used for the following.
+\textbf{Claude (Anthropic), an AI assistant}, used through the Claude app in October
+and November 2026 (model identifier shown by the app: \texttt{claude-fable-5-2}).
+Before the proposal it helped me compare topics and check that the data exists.
+The project itself was built after the proposal was approved. It was used for the
+following.
 \begin{itemize}
 \item \emph{Design.} Checking that the data sources exist and are sufficient, and
 proposing the label design, the point-in-time data and the walk-forward test. The
@@ -623,10 +629,8 @@ each with a one-line reason. These are stored in
 sample of 25 deals with links to the filings is stored in
 \texttt{data/review/spot\_check\_sample.csv} so that the classification can be
 checked independently.
-% HELIO: add here what your own check of that sample found.
 \item \emph{Text.} The assistant drafted this paper from the outputs of the
 notebooks, under my direction.
-% HELIO: if you rewrite parts yourself, say so here ("I revised sections ...").
 \end{itemize}
 
 \textbf{Python packages}: pandas and NumPy (data handling), scikit-learn (logistic
