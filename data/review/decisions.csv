@@ -1,0 +1,742 @@
+deal_id,name,sponsor,decision,note
+1001606_1,BLOUNT INTERNATIONAL INC,American Securities,Y,
+1002531_1,TOLLGRADE COMMUNICATIONS INC \PA\,Golden Gate Capital,Y,
+1003124_1,PHARMACEUTICAL PRODUCT DEVELOPMENT INC,Carlyle,Y,
+1003124_1,PHARMACEUTICAL PRODUCT DEVELOPMENT INC,Hellman & Friedman,Y,
+1003642_1,IMPAX LABORATORIES INC,TPG,N,merger with Amneal
+1006892_1,JDA SOFTWARE GROUP INC,New Mountain Capital,A,"bought by RedPrairie, a New Mountain company"
+1008586_1,STREAMLINE HEALTH SOLUTIONS INC.  (STRM),Thoma Bravo,N,"sale of one business, company continued"
+1011290_1,99 CENTS ONLY STORES,Ares Management,Y,
+1011432_1,"CYNERGISTEK, INC",Altaris,A,"bought by Clearwater, an Altaris company"
+1012100_1,SEALED AIR CORP/DE  (SEE),Clayton Dubilier & Rice,Y,
+1012620_1,GENESEE & WYOMING INC,Brookfield,Y,
+1014739_2,"Option Care Health, Inc.  (OPCH)",Clayton Dubilier & Rice,Y,
+1016125_1,ULTIMATE SOFTWARE GROUP INC,Blackstone,Y,
+1016125_1,ULTIMATE SOFTWARE GROUP INC,Hellman & Friedman,Y,
+1017712_1,HOT TOPIC INC /CA/,Sycamore Partners,Y,
+1018946_1,STEINER LEISURE Ltd,L Catterton,Y,
+1019737_1,NAVIGANT CONSULTING INC,Veritas Capital,A,"bought by Guidehouse, a Veritas company"
+1021162_1,TRIUMPH GROUP INC  (TGI),Berkshire Partners,Y,
+1021162_1,TRIUMPH GROUP INC  (TGI),Warburg Pincus,Y,
+1023459_1,"Simulations Plus, Inc.  (SLP)",Altaris,Y,
+1024657_1,WEST CORP,Apollo,Y,THL was an existing owner
+1024657_1,WEST CORP,Thomas H. Lee Partners,N,THL was an existing owner
+1024725_2,TENNECO INC,Apollo,Y,
+1026650_1,ERESEARCHTECHNOLOGY INC /DE/,Genstar Capital,Y,
+1029299_1,"DELTEK, INC",New Mountain Capital,N,New Mountain was the seller
+1029299_1,"DELTEK, INC",Thoma Bravo,Y,New Mountain was the seller
+1030484_1,RENAISSANCE LEARNING INC,Permira,Y,Thoma Bravo was a rival bidder
+1030484_1,RENAISSANCE LEARNING INC,Thoma Bravo,N,Thoma Bravo was a rival bidder
+103096_1,TRC COMPANIES INC /DE/,New Mountain Capital,Y,
+1032761_1,KEYNOTE SYSTEMS INC,Thoma Bravo,Y,
+1033032_1,SILVERLEAF RESORTS INC,Cerberus,Y,
+1036188_1,QAD INC,Thoma Bravo,Y,
+1037390_1,"INDUS REALTY TRUST, INC.",Centerbridge,Y,
+1037461_1,BJS WHOLESALE CLUB INC,CVC Capital Partners,Y,
+1037461_1,BJS WHOLESALE CLUB INC,Leonard Green,Y,
+1039828_1,"AMERICAN EQUITY INVESTMENT LIFE HOLDING CO  (ANG-PA, ANG-PB)",Brookfield,A,"bought by Brookfield Reinsurance, a listed Brookfield affiliate"
+1040416_1,INSPIRE PHARMACEUTICALS INC,Warburg Pincus,N,Warburg was a shareholder; the buyer was Merck
+104207_1,WALGREEN CO,KKR,N,Alliance Boots transaction
+1043533_1,ABOVENET INC,GTCR,A,bought by Zayo with equity from GTCR
+1050007_1,NUTRACEUTICAL INTERNATIONAL CORP,HGGC,Y,
+1051251_1,J CREW GROUP INC,Leonard Green,Y,
+1051251_1,J CREW GROUP INC,TPG,Y,
+1051771_1,BELK INC,Sycamore Partners,Y,
+1053532_1,LaSalle Hotel Properties,Blackstone,Y,"Blackstone deal announced May 2018, later topped by Pebblebrook"
+1057060_1,MARINEMAX INC  (HZO),Blackstone,A,"bought by Safe Harbor Marinas, a Blackstone company"
+1057436_1,"STRATEGIC HOTELS & RESORTS, INC",Blackstone,Y,
+1058299_1,LIONBRIDGE TECHNOLOGIES INC /DE/,H.I.G. Capital,Y,
+1059262_1,STANDARD PARKING CORP  (CRLKP),Kohlberg & Company,N,company was the acquirer
+1060009_1,"KINDRED HEALTHCARE, INC",TPG,Y,
+1060009_1,"KINDRED HEALTHCARE, INC",Welsh Carson,Y,
+1060232_1,"COLLECTIVE BRANDS, INC.",Golden Gate Capital,Y,"consortium of Wolverine, Blum and Golden Gate"
+1060749_1,"KNIGHT CAPITAL GROUP, INC.",Blackstone,N,merger with GETCO
+1060749_1,"KNIGHT CAPITAL GROUP, INC.",General Atlantic,N,merger with GETCO
+1062292_1,XO GROUP INC.,Permira,A,"bought by WeddingWire, backed by Permira"
+1062449_1,BUFFALO WILD WINGS INC,Roark Capital,A,"bought by Arby's, a Roark company"
+1062530_1,DIGITAL RIVER INC /DE,Siris Capital,Y,
+1065087_1,ALBANY MOLECULAR RESEARCH INC,Carlyle,Y,
+1065087_1,ALBANY MOLECULAR RESEARCH INC,GTCR,Y,
+1065837_1,SKECHERS USA INC  (SKX),3G Capital,Y,
+1066107_1,EL PASO CORP/DE,Carlyle,N,buyer was Kinder Morgan
+1066605_1,HEIDRICK & STRUGGLES INTERNATIONAL INC  (HSII),Advent International,Y,
+1067419_1,MISSION WEST PROPERTIES INC,TPG,Y,asset sale to DivcoWest and TPG
+1069353_1,CONEXANT SYSTEMS INC,Golden Gate Capital,Y,
+1073349_1,BOTTOMLINE TECHNOLOGIES INC,Thoma Bravo,Y,
+1076195_1,"LIFE TIME FITNESS, INC.",Leonard Green,Y,
+1076195_1,"LIFE TIME FITNESS, INC.",TPG,Y,
+107681_1,WINN DIXIE STORES INC,Lone Star Funds,A,"bought by BI-LO, owned by Lone Star, with Lone Star equity"
+1078099_1,"Meet Group, Inc.",General Atlantic,A,bought by a company jointly owned by ProSieben and General Atlantic
+1080099_1,INFORMATICA CORP,Permira,Y,
+1080747_1,GREENWAY MEDICAL TECHNOLOGIES INC,Vista Equity Partners,A,"bought by Vitera, a Vista company"
+1082526_1,SCIQUEST INC,Accel-KKR,Y,"text match on AKKR, the buyer is Accel-KKR"
+1082526_1,SCIQUEST INC,KKR,N,"text match on AKKR, the buyer is Accel-KKR"
+1082754_1,TEAM HEALTH HOLDINGS INC.,Blackstone,Y,
+1082923_1,STAMPS.COM INC,Thoma Bravo,Y,
+1084876_1,RAE SYSTEMS INC,Vector Capital,Y,
+1085280_1,TIBCO SOFTWARE INC,Vista Equity Partners,Y,
+1085621_1,Actua Corp,CVC Capital Partners,N,sale of some businesses then liquidation
+1085869_1,PERFICIENT INC  (PRFT),EQT,Y,
+1086939_1,NOVAMED INC,H.I.G. Capital,Y,THL Capital appears as a lender
+1086939_1,NOVAMED INC,Thomas H. Lee Partners,N,THL Capital appears as a lender
+1088033_1,QUEST SOFTWARE INC,Insight Partners,N,final buyer Dell; the earlier Insight deal was topped
+1088033_1,QUEST SOFTWARE INC,Vector Capital,N,final buyer Dell; the earlier Insight deal was topped
+1089907_1,"SWK Holdings Corp  (SWKH, SWKHL)",BC Partners,N,unrelated mention
+1091171_1,BLUE NILE INC,Bain Capital,Y,
+1091748_1,"Argo Group International Holdings, Ltd.  (ARGD, ARGO-PA)",Brookfield,A,"bought by Brookfield Reinsurance, a listed Brookfield affiliate"
+1091883_1,CIRCOR INTERNATIONAL INC,KKR,Y,
+1091907_1,WORLD WRESTLING ENTERTAINMENTINC,Silver Lake,N,merger with Endeavor's UFC
+1092367_1,SYCAMORE NETWORKS INC,Blackstone,N,asset sale; Blackstone was adviser
+1092367_1,SYCAMORE NETWORKS INC,Marlin Equity,N,asset sale; Blackstone was adviser
+1095291_1,"WEB.COM GROUP, INC.",General Atlantic,N,Web.com was the acquirer
+1095291_2,"WEB.COM GROUP, INC.",Siris Capital,Y,
+1095600_1,BLUE COAT SYSTEMS INC,Francisco Partners,N,Francisco Partners was an existing investor
+1095600_1,BLUE COAT SYSTEMS INC,Thoma Bravo,Y,Francisco Partners was an existing investor
+1097264_1,ALLOS THERAPEUTICS INC,Warburg Pincus,N,Warburg was a shareholder; stock merger
+1098277_1,WEBSENSE INC,Vista Equity Partners,Y,
+1100270_1,KRISPY KREME DOUGHNUTS INC,JAB Holding,Y,
+1100820_1,"Encompass Group Affiliates, Inc",H.I.G. Capital,N,asset sale; H.I.G. was an existing holder
+1102112_1,PACWEST BANCORP,Centerbridge,N,bank merger with sponsor equity investment
+1102112_1,PACWEST BANCORP,Warburg Pincus,N,bank merger with sponsor equity investment
+1106942_1,BLACKBOARD INC,Providence Equity,Y,
+1107694_1,"RACKSPACE HOSTING, INC.",Apollo,Y,
+1108320_1,SMTC CORP,H.I.G. Capital,Y,
+1108426_1,TXNM ENERGY INC  (TXNM),Blackstone,Y,
+1110611_1,ON24 INC.  (ONTF),Blackstone,A,"bought by Cvent, a Blackstone company"
+1114483_1,Integer Holdings Corp  (ITGR),KKR,Y,
+1115222_1,DUN & BRADSTREET CORP/NW,Thomas H. Lee Partners,Y,
+1118417_1,"MODEL N, INC.",Vista Equity Partners,Y,
+1121142_1,Maxar Technologies Inc.,Advent International,Y,
+1122388_1,ELLIE MAE INC,Thoma Bravo,Y,
+1122897_1,CVENT INC,Vista Equity Partners,Y,
+1124610_2,"VMWARE, INC.",Silver Lake,N,buyer Broadcom
+1125920_1,SHUTTERFLY INC,Apollo,Y,
+1129633_1,PHOENIX COMPANIES INC/DE,Golden Gate Capital,A,"bought by Nassau Re, owned by Golden Gate"
+1130591_1,XENOPORT INC,KKR,A,"bought by Arbor Pharmaceuticals, in which KKR held a large stake"
+1131096_1,ATHENAHEALTH INC,Elliott / Evergreen Coast,Y,KKR units provided debt and preferred financing
+1131096_1,ATHENAHEALTH INC,KKR,N,KKR units provided debt and preferred financing
+1131096_1,ATHENAHEALTH INC,Veritas Capital,Y,KKR units provided debt and preferred financing
+1135185_1,ATLAS AIR WORLDWIDE HOLDINGS INC,Apollo,Y,
+1145057_1,"FORESCOUT TECHNOLOGIES, INC",Advent International,Y,
+1157377_1,ADVISORY BOARD CO,Vista Equity Partners,N,company merged into Optum; Vista bought one division
+1159167_1,IROBOT CORP  (IRBT),Carlyle,N,buyer Amazon; Carlyle was a lender
+1160951_1,"DUCK CREEK TECHNOLOGIES, INC.",Apax Partners,N,Apax was the selling holder
+1160951_1,"DUCK CREEK TECHNOLOGIES, INC.",Vista Equity Partners,Y,Apax was the selling holder
+1161315_1,YODLEE INC,Warburg Pincus,N,buyer Envestnet; Warburg was a shareholder
+1163932_1,ACTIVE NETWORK INC,Vista Equity Partners,Y,
+1165231_1,"PROCERA NETWORKS, INC.",Francisco Partners,Y,
+1166388_1,VERINT SYSTEMS INC  (VRNT),Thoma Bravo,Y,
+1169652_1,CHANNELADVISOR CORP,GTCR,A,"bought by CommerceHub, owned by Insight, with equity from GTCR and Sycamore"
+1169652_1,CHANNELADVISOR CORP,Insight Partners,A,"bought by CommerceHub, owned by Insight, with equity from GTCR and Sycamore"
+1169652_1,CHANNELADVISOR CORP,Sycamore Partners,A,"bought by CommerceHub, owned by Insight, with equity from GTCR and Sycamore"
+1170534_1,MITEL NETWORKS CORP,Searchlight Capital,Y,
+1174527_1,CITADEL BROADCASTING CORP,Bain Capital,N,buyer was Cumulus Media
+1174527_1,CITADEL BROADCASTING CORP,Blackstone,N,buyer was Cumulus Media
+1177394_1,SYNNEX CORP  (SNX),Apollo,N,company was the acquirer
+1179060_1,"EnLink Midstream Partners, LP",TPG,N,internal simplification merger
+1183186_1,NATIONAL FINANCIAL PARTNERS CORP,Madison Dearborn,Y,
+1196501_1,HMS HOLDINGS CORP,Veritas Capital,A,"bought by Gainwell, a Veritas company"
+1204560_1,"MPG Office Trust, Inc.",Brookfield,Y,
+1207074_1,VIRTUSA CORP,New Mountain Capital,N,buyer Baring Private Equity Asia; New Mountain was a shareholder
+1211759_1,CONNECTURE INC,Francisco Partners,Y,
+1212458_1,PROOFPOINT INC,Thoma Bravo,Y,
+1216596_1,NORTEK INC,Thomas H. Lee Partners,N,buyer Melrose
+1223862_1,INFOBLOX INC,Vista Equity Partners,Y,
+1237746_1,"Endurance International Group Holdings, Inc.",Clearlake Capital,Y,Warburg was the seller
+1237746_1,"Endurance International Group Holdings, Inc.",Warburg Pincus,N,Warburg was the seller
+1259515_1,CONTROL4 CORP,Hellman & Friedman,A,"bought by SnapAV, an H&F company"
+1262959_1,HINES REAL ESTATE INVESTMENT TRUST INC,Blackstone,N,"sale of some properties, not of the company"
+1265888_1,NEUSTAR INC,Golden Gate Capital,Y,
+1267395_2,"ASPEN INSURANCE HOLDINGS LTD  (AHL-PC, AHL-PD, AHL-PE)",Apollo,Y,
+1268671_1,TNS INC,Siris Capital,Y,
+1269871_1,"PHYSICIANS FORMULA HOLDINGS, INC.",Blackstone,N,Blackstone Advisory Partners was the financial adviser
+1271625_1,DFC GLOBAL CORP.,Lone Star Funds,Y,
+1271940_1,"CHINA FIRE & SECURITY GROUP, INC.",Bain Capital,Y,
+1273931_1,MONEYGRAM INTERNATIONAL INC,Thomas H. Lee Partners,N,buyer Ant Financial; THL was a shareholder
+1273931_2,MONEYGRAM INTERNATIONAL INC,Madison Dearborn,Y,
+1277151_1,APPLE REIT SIX INC,Blackstone,Y,
+1277406_1,"SPIRIT REALTY CAPITAL, INC.",TPG,N,merger with a Cole REIT
+1279176_1,"CPI INTERNATIONAL, INC.",Veritas Capital,Y,
+1282398_1,WCA WASTE CORP,Ares Management,N,buyer was Macquarie Infrastructure; Ares held preferred stock
+1282648_1,BATTALION OIL CORP  (BATL),Brookfield,N,buyer Fury Resources
+1283630_1,AMERICAN CAMPUS COMMUNITIES INC,Blackstone,Y,
+1283709_1,THOMAS PROPERTIES GROUP INC,TPG,N,TPG here is Thomas Properties Group
+1284807_1,PLY GEM HOLDINGS INC,Clayton Dubilier & Rice,Y,
+1286225_1,"RealPage, Inc.",Apollo,N,Apollo units were lenders
+1286225_1,"RealPage, Inc.",Thoma Bravo,Y,
+1289236_1,BioMed Realty Trust Inc,Blackstone,Y,
+1289790_1,Macquarie Infrastructure Corp,Blackstone,N,main business sold to KKR and the rest merged away; Blackstone only in a comparison table
+1289790_1,Macquarie Infrastructure Corp,KKR,Y,main business sold to KKR and the rest merged away; Blackstone only in a comparison table
+1292055_1,Symmetry Medical Inc.,Genstar Capital,A,"bought by Tecomet, a Genstar company"
+1292653_1,"Inteliquent, Inc.",GTCR,Y,
+1293971_1,"bluebird bio, Inc.  (BLUE)",Carlyle,Y,
+1294538_1,"Great Wolf Resorts, Inc.",Apollo,Y,
+1297587_1,Gramercy Property Trust,Blackstone,Y,
+1297704_1,OHA Investment Corp,BC Partners,N,merger of lending funds
+12978_1,OFFICEMAX INC,BC Partners,N,Office Depot merger
+1301236_1,"Sotherly Hotels Inc.  (SOHO, SOHOB, SOHON, SOHOO)",Apollo,N,Apollo was a lender
+1301611_1,"LIFEPOINT HEALTH, INC.",Apollo,Y,
+1302343_1,"Education Realty Trust, Inc.",Blackstone,N,buyer Greystar; Blackstone bought some assets
+1304421_1,"Consolidated Communications Holdings, Inc.  (CNSL)",Searchlight Capital,Y,
+1305294_1,QLIK TECHNOLOGIES INC,Thoma Bravo,Y,
+1312073_1,"VERIFONE SYSTEMS, INC.",Francisco Partners,Y,
+1314223_1,"Amber Road, Inc.",Elliott / Evergreen Coast,A,"bought by E2open, a company backed by Insight and Elliott"
+1314223_1,"Amber Road, Inc.",Insight Partners,A,"bought by E2open, a company backed by Insight and Elliott"
+1316898_1,"JAMBA, INC.",Roark Capital,A,"bought by Focus Brands, a Roark company"
+1318568_1,Everi Holdings Inc.  (EVRI),Apollo,Y,
+1319161_1,Warner Music Group Corp.  (WMG),Bain Capital,N,buyer was Access Industries; THL and Bain were sellers
+1319161_1,Warner Music Group Corp.  (WMG),Thomas H. Lee Partners,N,buyer was Access Industries; THL and Bain were sellers
+1320414_1,SELECT MEDICAL HOLDINGS CORP  (SEM),Welsh Carson,Y,
+1322554_1,Xactly Corp,Vista Equity Partners,Y,
+1324245_1,"SOLERA HOLDINGS, INC",Vista Equity Partners,Y,
+1326200_1,GENCO SHIPPING & TRADING LTD  (GNK),Blackstone,N,Blackstone Advisory Partners was adviser
+1326428_1,"ROAN RESOURCES, INC.",Warburg Pincus,A,"bought by Citizen Energy, a Warburg company"
+1326583_1,WebMD Health Corp.,KKR,A,"bought by Internet Brands, a KKR company"
+1326973_1,"SMART Modular Technologies (WWH), Inc.",Silver Lake,Y,
+1328015_1,Imprivata Inc,Thoma Bravo,Y,
+1329011_1,"Apple REIT Seven, Inc.",Blackstone,N,merger of Apple REITs; Blackstone mention is about another deal
+1329919_1,"Vocus, Inc.",GTCR,Y,
+1330421_1,Bazaarvoice Inc,Marlin Equity,Y,
+1331745_1,"TAL International Group, Inc.",Warburg Pincus,N,stock merger with Triton
+1331875_1,"Fidelity National Financial, Inc.  (FNF)",Thomas H. Lee Partners,N,not a takeover
+1333986_1,"Equitable Holdings, Inc.  (EQH, EQH-PA, EQH-PC)",Blackstone,N,merger of two insurers
+1334478_1,"NCI, Inc.",H.I.G. Capital,Y,
+1334978_2,"Clear Channel Outdoor Holdings, Inc.  (CCO)",Ares Management,N,buyer Mubadala Capital and TWG; Ares was a shareholder
+1337619_1,"ENVESTNET, INC.  (ENV)",Bain Capital,Y,
+1340122_1,"Calumet Specialty Products Partners, L.P.",Warburg Pincus,N,corporate conversion
+1344154_1,Emergency Medical Services CORP,Clayton Dubilier & Rice,Y,Onex was the selling owner
+1344154_1,Emergency Medical Services CORP,Onex,N,Onex was the selling owner
+1344632_1,"Lawson Software, Inc.",Golden Gate Capital,A,Golden Gate together with its portfolio company Infor
+1344907_1,"GLOBAL TRAFFIC NETWORK, INC.",GTCR,Y,
+1345840_1,"Hughes Communications, Inc.",Apollo,N,Apollo was the 57% owner; the buyer was EchoStar
+1348036_1,"AVALARA, INC.",Vista Equity Partners,Y,
+1348334_1,BARRACUDA NETWORKS INC,Thoma Bravo,Y,
+1350381_1,INNERWORKINGS INC,Blackstone,A,bought by HH Global with Blackstone equity
+1353283_1,SPLUNK INC,Hellman & Friedman,N,buyer Cisco
+1355754_1,INSTRUCTURE INC,Thoma Bravo,Y,
+1357204_1,"DUNKIN' BRANDS GROUP, INC.",Roark Capital,A,"bought by Inspire Brands, a Roark company"
+1357326_1,"Riverbed Technology, Inc.",Thoma Bravo,Y,
+1361872_1,"Westway Group, Inc.",EQT,Y,
+1363829_1,"Enstar Group LTD  (ESGR, ESGRO, ESGRP)",Stone Point Capital,N,buyer Sixth Street; Stone Point was a shareholder
+1364962_1,IMPERVA INC,Thoma Bravo,Y,
+1365555_1,"Amtrust Financial Services, Inc.",Stone Point Capital,Y,family buyout together with Stone Point
+1366561_1,SMARTSHEET INC  (SMAR),Blackstone,Y,
+1366561_1,SMARTSHEET INC  (SMAR),Thoma Bravo,N,
+1366561_1,SMARTSHEET INC  (SMAR),Vista Equity Partners,Y,
+1373561_1,"NewStar Financial, Inc.",Blackstone,N,buyer First Eagle; GSO bought assets
+1378718_1,"Wesco Aircraft Holdings, Inc",Carlyle,N,Carlyle was the seller
+1378718_1,"Wesco Aircraft Holdings, Inc",Platinum Equity,Y,Carlyle was the seller
+1378774_2,Sentio Healthcare Properties Inc,KKR,N,buyer Kayne Anderson; KKR was an investor in the company
+1379895_2,DYNEGY INC.,Brookfield,N,merger with Vistra
+1380393_1,Fortress Investment Group LLC,Fortress Investment Group,N,Fortress itself was bought by SoftBank
+1385292_1,Monotype Imaging Holdings Inc.,HGGC,Y,
+1385867_1,Coupa Software Inc,Thoma Bravo,Y,
+1386926_1,KKR Financial Holdings LLC,Accel-KKR,N,"merged into KKR itself, stock deal"
+1386926_1,KKR Financial Holdings LLC,KKR,N,"merged into KKR itself, stock deal"
+1387361_1,"Apple REIT Eight, Inc.",Blackstone,N,merger of Apple REITs; Blackstone mention is about another deal
+1388195_1,PharMerica CORP,KKR,Y,
+1391127_1,"Limelight Networks, Inc.  (EGIO)",Apollo,N,company was the acquirer
+1392522_1,"Freescale Semiconductor, Ltd.",Blackstone,N,merger with NXP; sponsors were sellers
+1392522_1,"Freescale Semiconductor, Ltd.",Carlyle,N,merger with NXP; sponsors were sellers
+1392522_1,"Freescale Semiconductor, Ltd.",Permira,N,merger with NXP; sponsors were sellers
+1392522_1,"Freescale Semiconductor, Ltd.",TPG,N,merger with NXP; sponsors were sellers
+1392972_1,"PROS Holdings, Inc.  (PRO)",Thoma Bravo,Y,
+1397821_1,Duff & Phelps Corp,Carlyle,Y,
+1397821_1,Duff & Phelps Corp,Stone Point Capital,Y,
+1401680_1,Cornerstone OnDemand Inc,Clearlake Capital,Y,Silver Lake was an existing investor
+1401680_1,Cornerstone OnDemand Inc,Silver Lake,N,Silver Lake was an existing investor
+1403528_1,"Oaktree Capital Group, LLC  (OAK-PA, OAK-PB)",Brookfield,N,"bought by Brookfield the asset manager, not a fund buyout"
+1405277_1,"Constant Contact, Inc.",Warburg Pincus,N,buyer Endurance International
+1407623_1,RETAIL OPPORTUNITY INVESTMENTS CORP  (ROIC),Blackstone,Y,
+1408287_1,Zep Inc.,New Mountain Capital,Y,
+1411488_1,"BLACKHAWK NETWORK HOLDINGS, INC",Silver Lake,Y,
+1412232_1,VWR Corp,Madison Dearborn,N,"bought by Avantor, a New Mountain company"
+1412232_1,VWR Corp,New Mountain Capital,A,"bought by Avantor, a New Mountain company"
+1415301_1,"Del Frisco's Restaurant Group, Inc.",L Catterton,Y,
+1417398_1,"Hillenbrand, Inc.  (HI)",Lone Star Funds,Y,
+1418135_1,"Dr Pepper Snapple Group, Inc.  (KDP)",JAB Holding,N,merger with JAB-controlled Keurig; shares stayed listed
+1419625_1,Apptio Inc,Vista Equity Partners,Y,
+1420070_1,"RESEARCH PHARMACEUTICAL SERVICES, INC.",Warburg Pincus,Y,
+1420302_1,"LogMeIn, Inc.",Elliott / Evergreen Coast,Y,
+1420302_1,"LogMeIn, Inc.",Francisco Partners,Y,
+1422183_1,FS KKR Capital Corp  (FSK),KKR,N,lending fund tender offer
+1422841_1,AquaVenture Holdings Ltd,Advent International,A,"bought by Culligan, owned by Advent and Centerbridge"
+1422841_1,AquaVenture Holdings Ltd,Centerbridge,A,"bought by Culligan, owned by Advent and Centerbridge"
+1423774_1,ZUORA INC  (ZUO),Silver Lake,Y,
+1424755_1,Travelport Worldwide LTD,Elliott / Evergreen Coast,Y,
+1424755_1,Travelport Worldwide LTD,Siris Capital,Y,
+1428522_1,"Radius Health, Inc.",Patient Square Capital,Y,
+1428669_1,"SolarWinds, Inc.",Silver Lake,Y,
+1428669_1,"SolarWinds, Inc.",Thoma Bravo,Y,
+1429775_1,"Lender Processing Services, Inc.",Thomas H. Lee Partners,N,buyer FNF; THL took a minority stake in a subsidiary
+1430592_1,"Financial Engines, Inc.",Hellman & Friedman,Y,
+1431695_1,Olo Inc.  (OLO),Thoma Bravo,Y,
+1433269_1,Diligent Corp,Insight Partners,Y,
+1433714_1,"CASTLIGHT HEALTH, INC.",Clayton Dubilier & Rice,A,"bought by Vera Whole Health, a CD&R company"
+1436126_1,"Mistras Group, Inc.  (MG)",H.I.G. Capital,Y,
+1437106_1,"Ascent Capital Group, Inc.",KKR,N,restructuring; KKR was a lender
+1437352_1,"EVERBRIDGE, INC.",Thoma Bravo,Y,
+1442626_1,"Bluerock Residential Growth REIT, Inc.",Blackstone,Y,
+1443646_1,Booz Allen Hamilton Holding Corp  (BAH),Carlyle,N,not a takeover; Carlyle was the controlling holder
+1444598_1,Emdeon Inc.,Blackstone,Y,H&F and GA were existing owners
+1444598_1,Emdeon Inc.,General Atlantic,N,H&F and GA were existing owners
+1444598_1,Emdeon Inc.,Hellman & Friedman,N,H&F and GA were existing owners
+1448056_1,"NEW RELIC, INC.",Francisco Partners,Y,
+1448056_1,"NEW RELIC, INC.",TPG,Y,
+1449488_1,CSI Compressco LP,EQT,N,stock merger with Kodiak
+1452217_1,TPC Group Inc.,Blackstone,N,bought by First Reserve and SK Capital; Blackstone backed a rival bid
+1454389_1,STONEGATE MORTGAGE CORP,Stone Point Capital,A,"bought by Home Point, owned by Stone Point funds"
+1458962_1,"MINDBODY, Inc.",Vista Equity Partners,Y,
+1463172_1,"Zendesk, Inc.",Hellman & Friedman,Y,
+1463172_1,"Zendesk, Inc.",Permira,Y,
+1464720_1,Industrial Income Trust Inc.,Blackstone,N,buyer Global Logistic Properties
+1465885_1,Western Asset Mortgage Capital Corp,TPG,N,merger of mortgage REITs
+1466815_1,"CAMBIUM LEARNING GROUP, INC.",Veritas Capital,Y,
+1468666_1,SecureWorks Corp  (SCWX),Thoma Bravo,A,"bought by Sophos, a Thoma Bravo company"
+1469433_1,Ancestry.com Inc.,Permira,Y,
+1470699_1,"Archipelago Learning, Inc.",Providence Equity,N,"bought by Plato Learning, a Thoma Bravo company; Providence was the seller"
+1470699_1,"Archipelago Learning, Inc.",Thoma Bravo,A,"bought by Plato Learning, a Thoma Bravo company; Providence was the seller"
+1471038_1,"GLOBAL DEFENSE TECHNOLOGY & SYSTEMS, INC.",Ares Management,Y,
+1471458_1,"rue21, inc.",Apax Partners,Y,
+1472595_1,R1 RCM INC.,New Mountain Capital,N,company was the acquirer
+1474042_1,Baltic Trading Ltd,Blackstone,N,Blackstone Advisory Partners was adviser
+1477200_1,Rocket Fuel Inc.,Vector Capital,A,"bought by Sizmek, a Vector company"
+1478950_1,"Excel Trust, Inc.",Blackstone,Y,
+1481832_1,PREFERRED APARTMENT COMMUNITIES INC,Blackstone,Y,
+1482512_1,"Hudson Pacific Properties, Inc.  (HPP, HPP-PC)",Blackstone,N,company was the acquirer
+1483830_1,Niska Gas Storage Partners LLC,Brookfield,Y,Carlyle and Riverstone were the sellers
+1483830_1,Niska Gas Storage Partners LLC,Carlyle,N,Carlyle and Riverstone were the sellers
+1484504_1,Gigamon Inc.,Elliott / Evergreen Coast,Y,
+1485469_1,"Tower International, Inc.",KPS Capital Partners,A,"bought by Autokiniton, a KPS company"
+1486800_1,"Higher One Holdings, Inc.",Providence Equity,A,"bought by Blackboard, a Providence company"
+1487712_1,AIR LEASE CORP  (AL),Apollo,A,consortium led by Sumitomo and SMBC with Apollo and Brookfield as co-investors
+1487712_1,AIR LEASE CORP  (AL),Brookfield,A,consortium led by Sumitomo and SMBC with Apollo and Brookfield as co-investors
+1487990_1,AEROFLEX HOLDING CORP.,Golden Gate Capital,N,buyer Cobham; sponsors were sellers
+1487999_1,SeaCube Container Leasing Ltd.,Fortress Investment Group,N,buyer Ontario Teachers; Fortress was the seller
+1489979_1,"Fresh Market, Inc.",Apollo,Y,
+1490660_1,"Marketo, Inc.",Vista Equity Partners,Y,
+1491501_1,TMS International Corp.,Onex,N,buyer Pritzker; Onex was the seller
+1492633_2,Nielsen Holdings plc,Advent International,N,"sale of one division, company continued"
+1494319_1,Univar Solutions Inc.,Apollo,Y,
+1494538_1,"Corporate Capital Trust, Inc.",KKR,N,merger of two lending funds
+1496048_1,GGP Inc.,Brookfield,Y,
+1496963_1,"Squarespace, Inc.  (SQSP)",Blackstone,N,General Atlantic rolled over; Blackstone Credit lent
+1496963_1,"Squarespace, Inc.  (SQSP)",General Atlantic,N,General Atlantic rolled over; Blackstone Credit lent
+1496963_1,"Squarespace, Inc.  (SQSP)",Permira,Y,General Atlantic rolled over; Blackstone Credit lent
+1497770_1,"Walker & Dunlop, Inc.  (WD)",Fortress Investment Group,N,company was the acquirer
+1498021_1,"ExamWorks Group, Inc.",Leonard Green,Y,
+1498068_1,"American Renal Associates Holdings, Inc.",Centerbridge,N,Centerbridge was the seller
+1498864_1,"Apple REIT Ten, Inc.",Blackstone,N,merger of Apple REITs
+1507563_1,"ESH Hospitality, Inc.",Blackstone,Y,
+1509432_1,RPX Corp,HGGC,Y,
+1509892_1,Garrison Capital Inc.,BC Partners,N,merger of lending funds
+1513761_1,Norwegian Cruise Line Holdings Ltd.  (NCLH),Apollo,N,company was the acquirer
+1517767_1,"Carlyle Credit Income Fund  (CCIA, CCIF)",Carlyle,N,fund tender offer linked to a change of manager
+1518222_1,"Bankrate, Inc.",Apax Partners,N,buyer Red Ventures; Apax was a seller
+1518222_1,"Bankrate, Inc.",General Atlantic,N,buyer Red Ventures; Apax was a seller
+1518222_1,"Bankrate, Inc.",Silver Lake,N,buyer Red Ventures; Apax was a seller
+1520566_1,Nationstar Mortgage Holdings Inc.,KKR,N,merger with WMIH
+1520744_1,Lumos Networks Corp.,EQT,Y,
+1524741_1,"U.S. SILICA HOLDINGS, INC.",Apollo,Y,
+1525759_1,FS KKR Capital Corp. II,KKR,N,merger of lending funds
+1527508_1,Pactiv Evergreen Inc.  (PTVE),Apollo,A,"bought by Novolex, an Apollo company"
+1527705_1,"ALST Casino Holdco, LLC",TPG,N,buyer Boyd Gaming
+1528129_1,"Vital Energy, Inc.  (VTLE)",KKR,N,merger with Crescent Energy
+1528558_1,"Rouse Properties, Inc.",Brookfield,Y,
+1528903_1,AVG Technologies N.V.,TA Associates,N,buyer Avast; TA Associates was a shareholder
+1535379_1,"Cloudera, Inc.",Clayton Dubilier & Rice,Y,
+1535379_1,"Cloudera, Inc.",KKR,Y,
+1540184_1,"Medallia, Inc.",Thoma Bravo,Y,
+1540400_1,E2open Inc,Elliott / Evergreen Coast,Y,Insight with Elliott as equity co-investor
+1540400_1,E2open Inc,Insight Partners,Y,Insight with Elliott as equity co-investor
+1540755_1,"Anaplan, Inc.",Thoma Bravo,Y,
+1543916_1,"ForgeRock, Inc.",KKR,N,KKR was a shareholder
+1543916_1,"ForgeRock, Inc.",Thoma Bravo,Y,KKR was a shareholder
+1545158_1,"Kraft Foods Group, Inc.",3G Capital,N,stock merger with Heinz; shareholders kept listed shares
+1545654_1,"Alexander & Baldwin, Inc.  (ALEX)",Blackstone,Y,
+1546640_1,ADT Corp,Apollo,Y,
+1547282_1,"Burger King Worldwide, Inc.",3G Capital,N,merger with Tim Hortons; 3G was already the owner
+1547282_1,"Burger King Worldwide, Inc.",Bain Capital,N,merger with Tim Hortons; 3G was already the owner
+1549872_1,"XURA, INC.",Cerberus,N,Cerberus was a lender
+1549872_1,"XURA, INC.",Siris Capital,Y,Cerberus was a lender
+1550695_1,Performant Healthcare Inc  (PHLT),New Mountain Capital,A,"bought by Machinify, a New Mountain company"
+1553023_1,CyrusOne Inc.,KKR,Y,
+1557127_1,"UserTesting, Inc.",Thoma Bravo,Y,
+1559484_1,"Resource REIT, Inc.",Blackstone,Y,
+1560385_1,"Liberty Media Corp  (FWONA, FWONB, FWONK, LLYVA, LLYVB, LLYVK, LSXMA, LSXMB, LSXMK)",CVC Capital Partners,N,company was the acquirer
+1561387_1,"Benefytt Technologies, Inc.",Madison Dearborn,Y,
+1563407_1,"Smart & Final Stores, Inc.",Apollo,Y,Ares was the selling holder
+1563407_1,"Smart & Final Stores, Inc.",Ares Management,N,Ares was the selling holder
+1563577_1,"Galera Therapeutics, Inc.  (GRTX)",Blackstone,N,unrelated mention
+1564406_1,"Oak Street Health, Inc.",General Atlantic,N,buyer CVS
+1566897_1,"Diamond Resorts International, Inc.",Apollo,Y,
+1567345_1,"HEMISPHERE MEDIA GROUP, INC.",Searchlight Capital,Y,
+1570827_1,"Victory Capital Holdings, Inc.  (VCTR)",Genstar Capital,Y,
+1574596_1,New Home Co Inc.,Apollo,Y,
+1575879_1,Caesars Acquisition Co,Apollo,N,merger of the two Caesars companies
+1575879_1,Caesars Acquisition Co,TPG,N,merger of the two Caesars companies
+1577095_1,"ClubCorp Holdings, Inc.",Apollo,Y,
+1577368_1,"QTS Realty Trust, Inc.",Blackstone,Y,
+1577916_1,"Premier, Inc.  (PINC)",Patient Square Capital,Y,
+1579214_1,"Emerald Holding, Inc.  (EEX)",Apollo,Y,Onex was the seller
+1579214_1,"Emerald Holding, Inc.  (EEX)",Onex,N,Onex was the seller
+1579412_1,FS Investment Corp III,KKR,N,merger of lending funds
+1581164_1,"Extended Stay America, Inc.",Blackstone,Y,
+1582616_1,"Norcraft Companies, Inc.",Onex,N,buyer Fortune Brands
+1583744_1,Arc Logistics Partners LP,Warburg Pincus,A,"bought by Zenith Energy, a Warburg company"
+1587755_1,"Intrawest Resorts Holdings, Inc.",Fortress Investment Group,N,buyer Aspen Skiing and KSL; Fortress was the seller
+1590364_1,"Fortress Transportation & Infrastructure Investors LLC  (FTAI, FTAIM, FTAIN, FTAIO, FTAIP)",Fortress Investment Group,N,internal reorganisation
+1591587_1,"AssetMark Financial Holdings, Inc.  (AMK)",GTCR,Y,
+1591877_1,Sizmek Inc.,Vector Capital,Y,
+1592000_1,"EnLink Midstream, LLC  (ENLC)",TPG,N,internal simplification merger
+1593222_1,"City Office REIT, Inc.  (CIO, CIO-PA)",Elliott / Evergreen Coast,Y,
+1593936_1,"Michaels Companies, Inc.",Apollo,Y,Bain was a selling holder
+1593936_1,"Michaels Companies, Inc.",Bain Capital,N,Bain was a selling holder
+1595262_1,"IMS Health Holdings, Inc.",Leonard Green,N,merger with Quintiles
+1595262_1,"IMS Health Holdings, Inc.",TPG,N,merger with Quintiles
+1596783_1,"Catalent, Inc.  (CTLT)",Elliott / Evergreen Coast,N,buyer Novo Holdings; Elliott was a shareholder
+1599489_1,Veritiv Corp,Clayton Dubilier & Rice,Y,
+1599947_1,"TerraForm Power, Inc.",Brookfield,N,"Brookfield bought 51 percent, company stayed listed"
+1599947_2,"TerraForm Power, Inc.",Brookfield,N,stock deal with listed Brookfield affiliate
+1600626_1,Peakstone Realty Trust  (PKST),Brookfield,Y,
+1601669_1,Watford Holdings Ltd.,Warburg Pincus,Y,bought by Arch together with Kelso and Warburg Pincus
+1604416_2,"Nexeo Solutions, Inc.",TPG,N,buyer Univar
+1606498_1,"AVANOS MEDICAL, INC.  (AVNS)",American Industrial Partners,Y,
+1607716_1,"Vivint Solar, Inc.",Blackstone,N,buyer SunEdison; Blackstone was the owner
+1607716_2,"Vivint Solar, Inc.",Blackstone,N,stock merger with Sunrun
+1608249_1,"Zayo Group Holdings, Inc.",EQT,Y,
+1608638_1,"Civitas Solutions, Inc.",Centerbridge,Y,
+1609151_1,"Weave Communications, Inc.  (WEAV)",Francisco Partners,Y,
+1609471_1,"Watermark Lodging Trust, Inc.",Brookfield,Y,
+1609702_1,"CDK Global, Inc.",Brookfield,Y,
+1610950_1,"INC Research Holdings, Inc.",Advent International,N,stock merger with inVentiv
+1610950_1,"INC Research Holdings, Inc.",Thomas H. Lee Partners,N,stock merger with inVentiv
+1610950_2,"Syneos Health, Inc.",Elliott / Evergreen Coast,Y,
+1610950_2,"Syneos Health, Inc.",Patient Square Capital,Y,
+1610950_2,"Syneos Health, Inc.",Veritas Capital,Y,
+1617896_1,Corporate Capital Trust II,KKR,N,merger of lending funds
+1618921_1,"Walgreens Boots Alliance, Inc.  (WBA)",Sycamore Partners,Y,
+1619954_1,"Inovalon Holdings, Inc.  (INOV)",Blackstone,N,Blackstone Credit was a lender
+1619954_1,"Inovalon Holdings, Inc.  (INOV)",Insight Partners,Y,Blackstone Credit was a lender
+1619954_1,"Inovalon Holdings, Inc.  (INOV)",Nordic Capital,Y,Blackstone Credit was a lender
+1620702_1,"TERRAFORM GLOBAL, INC.",Brookfield,Y,
+1626853_1,Majesco,Thoma Bravo,Y,
+1627487_1,"Fogo de Chao, Inc.",Thomas H. Lee Partners,N,buyer Rhone Capital; THL was the seller
+1627857_1,"Sailpoint Technologies Holdings, Inc.",Thoma Bravo,Y,
+1630132_1,"Bojangles', Inc.",Advent International,N,buyer Durational and Jordan; Advent was the seller
+1631825_1,"Presidio, Inc.",Apollo,N,Apollo was the seller
+1631825_1,"Presidio, Inc.",BC Partners,Y,Apollo was the seller
+1633142_1,"Press Ganey Holdings, Inc.",EQT,Y,
+1633651_1,"Tallgrass Energy, LP",Blackstone,Y,
+1634038_1,"ProSight Global, Inc.",TPG,N,buyer TowerBrook and Further Global; TPG was a seller
+1635984_1,"National Western Life Group, Inc.",Brookfield,N,"bought by Prosperity Life, an Elliott affiliate"
+1635984_1,"National Western Life Group, Inc.",Elliott / Evergreen Coast,A,"bought by Prosperity Life, an Elliott affiliate"
+1637417_1,FS Investment Corp IV,KKR,N,merger of lending funds
+1640313_1,"Amplify Snack Brands, INC",TA Associates,N,buyer Hershey
+1643269_1,"Sumo Logic, Inc.",Francisco Partners,Y,
+1644675_1,Mimecast Ltd,Blackstone,N,Blackstone Credit was a lender
+1644675_1,Mimecast Ltd,Permira,Y,Blackstone Credit was a lender
+1645494_1,ARRIS International plc,Carlyle,N,buyer CommScope; Carlyle financed the buyer
+1645926_1,Multi Packaging Solutions International Ltd,Carlyle,N,buyer WestRock; sponsors were sellers
+1645926_1,Multi Packaging Solutions International Ltd,Madison Dearborn,N,buyer WestRock; sponsors were sellers
+1647509_1,"Forest City Realty Trust, Inc.",Brookfield,Y,
+1651052_1,Focus Financial Partners Inc.,Clayton Dubilier & Rice,Y,
+1651052_1,Focus Financial Partners Inc.,Stone Point Capital,Y,
+1653558_2,"Priority Technology Holdings, Inc.  (PRTH, PRTHU)",Searchlight Capital,Y,founder-led buyout with Searchlight equity
+1657197_1,"Cotiviti Holdings, Inc.",Advent International,N,"bought by Verscend, a Veritas company; Advent was the seller"
+1657197_1,"Cotiviti Holdings, Inc.",Veritas Capital,A,"bought by Verscend, a Veritas company; Advent was the seller"
+1660734_1,"Triton International Ltd  (TRTN-PA, TRTN-PB, TRTN-PC, TRTN-PD, TRTN-PE)",Brookfield,Y,
+1664998_1,"KnowBe4, Inc.",KKR,Y,"Vista with KKR, an existing holder, as equity co-investor"
+1664998_1,"KnowBe4, Inc.",Vista Equity Partners,Y,"Vista with KKR, an existing holder, as equity co-investor"
+1665658_1,"CommerceHub, Inc.",GTCR,Y,
+1665658_1,"CommerceHub, Inc.",Sycamore Partners,Y,
+1668105_1,Talend S.A.,Thoma Bravo,Y,
+1668428_2,FGL Holdings,Blackstone,N,buyer FNF
+1674168_1,Hilton Grand Vacations Inc.  (HGV),Apollo,N,company was the acquirer
+1677761_1,"Parkway, Inc.",TPG,N,buyer CPPIB; TPG was a shareholder
+1678531_1,Envision Healthcare Corp,KKR,Y,
+1679826_1,Ping Identity Holding Corp.,Thoma Bravo,Y,Vista was the selling holder
+1679826_1,Ping Identity Holding Corp.,Vista Equity Partners,N,Vista was the selling holder
+1688941_1,"Foundation Building Materials, Inc.",American Securities,Y,
+1689923_1,"Alteryx, Inc.",Clearlake Capital,Y,
+1689923_1,"Alteryx, Inc.",Insight Partners,Y,
+1692787_2,Altus Midstream Co  (KNTK),Blackstone,N,company was the acquirer
+1693853_1,VINE ENERGY INC.,Blackstone,N,buyer Chesapeake; Blackstone was the owner
+1697152_1,"ConvergeOne Holdings, Inc.",CVC Capital Partners,Y,buyer vehicle controlled by CVC funds
+1697152_1,"ConvergeOne Holdings, Inc.",Clearlake Capital,N,buyer CVC; Clearlake was the seller
+1701040_1,CISION LTD.,GTCR,N,GTCR was an existing owner
+1701040_1,CISION LTD.,Platinum Equity,Y,GTCR was an existing owner
+1704596_1,"EVO Payments, Inc.",Madison Dearborn,N,buyer Global Payments
+1707178_1,CorePoint Lodging Inc.,Blackstone,N,Blackstone was a selling holder
+1707178_1,CorePoint Lodging Inc.,Cerberus,Y,Blackstone was a selling holder
+1713952_1,"Vivint Smart Home, Inc.",Blackstone,N,buyer NRG
+1713952_1,"Vivint Smart Home, Inc.",Fortress Investment Group,N,buyer NRG
+1719395_1,"Eargo, Inc.",Patient Square Capital,Y,
+1720821_2,PAE Inc,American Securities,A,"bought by Amentum, owned by American Securities and Lindsay Goldberg"
+1720821_2,PAE Inc,Platinum Equity,N,"bought by Amentum, owned by American Securities and Lindsay Goldberg"
+1721947_1,Jamf Holding Corp.  (JAMF),Francisco Partners,Y,Vista was the selling holder
+1721947_1,Jamf Holding Corp.  (JAMF),Vista Equity Partners,N,Vista was the selling holder
+1722438_1,"Doma Holdings, Inc.  (DOMA, DOMAW)",Centerbridge,A,"bought by Title Resources Group, a Centerbridge affiliate"
+1723866_1,"Select Interior Concepts, Inc.",Blackstone,N,buyer Sun Capital; Blackstone bought a division earlier
+1724570_1,DATTO HOLDING CORP.,Insight Partners,A,bought by Kaseya with Insight equity
+1724570_1,DATTO HOLDING CORP.,TPG,A,bought by Kaseya with TPG among its investors; Vista was the seller
+1724670_1,Perspecta Inc.,Veritas Capital,A,"bought by Peraton, a Veritas company"
+1724965_1,TALOS ENERGY INC.  (TALO),Apollo,N,company was the acquirer
+1724965_1,TALOS ENERGY INC.  (TALO),Carlyle,N,company was the acquirer
+1725057_1,"Dayforce, Inc.  (DAY)",Thoma Bravo,Y,
+1725057_1,"Dayforce, Inc.  (DAY)",Thomas H. Lee Partners,N,
+1725579_1,"Pluralsight, Inc.",Insight Partners,N,Insight was an existing investor
+1725579_1,"Pluralsight, Inc.",Vista Equity Partners,Y,Insight was an existing investor
+1731831_1,"Eidos Therapeutics, Inc.",KKR,N,merger with BridgeBio
+1739942_1,SolarWinds Corp  (SWI),Silver Lake,N,buyer Turn/River; Thoma Bravo and Silver Lake were sellers
+1739942_1,SolarWinds Corp  (SWI),Thoma Bravo,N,buyer Turn/River; Thoma Bravo and Silver Lake were sellers
+1743881_1,"BridgeBio Pharma, Inc.  (BBIO)",KKR,N,merger with BridgeBio
+1747748_1,Qualtrics International Inc.,Silver Lake,Y,
+1747748_1,Qualtrics International Inc.,Thoma Bravo,N,
+1749704_1,"AGILITI, INC. \DE",Thomas H. Lee Partners,Y,
+1752836_1,"COVETRUS, INC.",Clayton Dubilier & Rice,Y,
+1752836_1,"COVETRUS, INC.",TPG,Y,
+1766363_1,"Endeavor Group Holdings, Inc.  (EDR)",Silver Lake,Y,
+1770141_1,"UpHealth, Inc.  (UPHL)",GTCR,N,sale of a subsidiary
+1774155_1,BTRS Holdings Inc.,Bain Capital,N,Bain Capital Ventures was a holder rolling over
+1774155_1,BTRS Holdings Inc.,EQT,Y,Bain Capital Ventures was a holder rolling over
+1781870_1,"New Mountain Guardian III BDC, L.L.C.",New Mountain Capital,N,merger of lending funds
+1783317_1,McAfee Corp.,Advent International,Y,TPG and Thoma Bravo were existing owners
+1783317_1,McAfee Corp.,Permira,Y,TPG and Thoma Bravo were existing owners
+1783317_1,McAfee Corp.,TPG,N,TPG and Thoma Bravo were existing owners
+1783317_1,McAfee Corp.,Thoma Bravo,N,TPG and Thoma Bravo were existing owners
+1787640_1,"Convey Health Solutions Holdings, Inc.",TPG,Y,
+1790982_1,Arconic Corp,Apollo,Y,
+1791091_1,"SOC Telemed, Inc.",Patient Square Capital,Y,Warburg was the selling holder
+1791091_1,"SOC Telemed, Inc.",Warburg Pincus,N,Warburg was the selling holder
+1799208_1,"Dun & Bradstreet Holdings, Inc.  (DNB)",Clearlake Capital,Y,THL was a shareholder
+1799208_1,"Dun & Bradstreet Holdings, Inc.  (DNB)",Thomas H. Lee Partners,N,THL was a shareholder
+1800347_1,"E2open Parent Holdings, Inc.  (ETWO, ETWOW)",Elliott / Evergreen Coast,N,buyer WiseTech
+1800347_1,"E2open Parent Holdings, Inc.  (ETWO, ETWOW)",Insight Partners,N,Insight was a shareholder
+1801075_1,American National Group Inc,Brookfield,A,"bought by Brookfield Reinsurance, a listed Brookfield affiliate"
+1801754_1,"Trean Insurance Group, Inc.",Altaris,Y,
+1806201_1,Open Lending Corp  (LPRO),Blackstone,A,"bought by ANV, a platform owned by AmTrust and Blackstone"
+1810739_1,"Radius Global Infrastructure, Inc.",Centerbridge,N,Centerbridge was a shareholder
+1810739_1,"Radius Global Infrastructure, Inc.",EQT,Y,Centerbridge was a shareholder
+1816233_1,"Sharecare, Inc.  (SHCR, SHCRW)",Altaris,Y,
+1819928_1,"DoubleVerify Holdings, Inc.  (DV)",Brookfield,A,"bought by Nielsen, owned by Elliott and Brookfield funds"
+1819928_1,"DoubleVerify Holdings, Inc.  (DV)",Elliott / Evergreen Coast,A,"bought by Nielsen, owned by Elliott and Brookfield funds"
+1819928_1,"DoubleVerify Holdings, Inc.  (DV)",Providence Equity,N,"bought by Nielsen, owned by Elliott and Brookfield funds"
+1820877_1,Apartment Income REIT Corp.,Blackstone,Y,
+1822250_1,ContextLogic Inc.  (LOGC),General Atlantic,N,asset sale
+1823144_2,"CompoSecure, Inc.  (CMPO, CMPOW)",Platinum Equity,N,company was the acquirer
+1826018_1,"ROVER GROUP, INC.",Blackstone,Y,
+1827075_1,CVENT HOLDING CORP.,Blackstone,Y,Vista was the selling holder
+1827075_1,CVENT HOLDING CORP.,Thoma Bravo,N,Vista was the selling holder
+1827075_1,CVENT HOLDING CORP.,Vista Equity Partners,N,Vista was the selling holder
+1828182_1,"Signify Health, Inc.",New Mountain Capital,N,buyer CVS
+1828443_1,Ortho Clinical Diagnostics Holdings plc,Carlyle,N,merger with Quidel; Carlyle was a shareholder
+1828723_1,"Altus Power, Inc.  (AMPS)",Blackstone,N,Blackstone Credit was a shareholder
+1828723_1,"Altus Power, Inc.  (AMPS)",TPG,Y,Blackstone Credit was a shareholder
+1829864_1,"TaskUs, Inc.  (TASK)",Blackstone,Y,
+1830197_1,Home Point Capital Inc.,Stone Point Capital,N,buyer Mr. Cooper; Stone Point was the seller
+1831617_1,"Diversey Holdings, Ltd.",Bain Capital,N,"bought by Solenis, a Platinum company; Bain was the seller"
+1831617_1,"Diversey Holdings, Ltd.",Platinum Equity,A,"bought by Solenis, a Platinum company; Bain was the seller"
+1834494_1,"MeridianLink, Inc.  (MLNK)",Centerbridge,Y,Thoma Bravo was the selling holder
+1834494_1,"MeridianLink, Inc.  (MLNK)",Thoma Bravo,N,Thoma Bravo was the selling holder
+1835378_1,"Innovid Corp.  (CTV, CTV-WT)",CVC Capital Partners,A,"bought by Mediaocean, owned by CVC and TA Associates"
+1835378_1,"Innovid Corp.  (CTV, CTV-WT)",TA Associates,A,"bought by Mediaocean, owned by CVC and TA Associates"
+1835681_1,"POWERSCHOOL HOLDINGS, INC.  (PWSC)",Bain Capital,Y,Vista and Onex were existing owners
+1835681_1,"POWERSCHOOL HOLDINGS, INC.  (PWSC)",Onex,N,Vista and Onex were existing owners
+1835681_1,"POWERSCHOOL HOLDINGS, INC.  (PWSC)",Vista Equity Partners,N,Vista and Onex were existing owners
+1838672_1,"AdTheorent Holding Company, Inc.",H.I.G. Capital,N,buyer Cadent (Novacap); H.I.G. was a shareholder
+1841804_1,"INSTRUCTURE HOLDINGS, INC.  (INST)",KKR,Y,Thoma Bravo was the seller
+1841804_1,"INSTRUCTURE HOLDINGS, INC.  (INST)",Thoma Bravo,N,Thoma Bravo was the seller
+1842718_1,INTEGRAL AD SCIENCE HOLDING CORP.  (IAS),Vista Equity Partners,N,buyer Novacap; Vista was the seller
+1844280_1,"Thorne Healthtech, Inc.",L Catterton,Y,
+1846510_1,Soho House & Co Inc.  (SHCO),Apollo,A,buyer MCR with Apollo funds as equity partner
+1854401_1,Bridge Investment Group Holdings Inc.  (BRDG),Apollo,N,Apollo the asset manager bought the firm for stock
+1855457_1,"KORE Group Holdings, Inc.  (KORE, KORGW)",Cerberus,N,Cerberus was a shareholder
+1855457_1,"KORE Group Holdings, Inc.  (KORE, KORGW)",Searchlight Capital,Y,Cerberus was a shareholder
+1856236_1,"European Wax Center, Inc.  (EWCZ)",General Atlantic,Y,
+1856430_1,Snap One Holdings Corp.,Clayton Dubilier & Rice,N,buyer Resideo; H&F was the seller
+1856430_1,Snap One Holdings Corp.,Hellman & Friedman,N,buyer Resideo; H&F was the seller
+1858257_1,"AvidXchange Holdings, Inc.  (AVDX)",TPG,Y,
+1859285_1,HireRight Holdings Corp,General Atlantic,Y,
+1859285_1,HireRight Holdings Corp,Stone Point Capital,Y,
+1863105_1,"EngageSmart, Inc.",General Atlantic,N,General Atlantic was the existing owner rolling over
+1863105_1,"EngageSmart, Inc.",Vista Equity Partners,Y,General Atlantic was the existing owner rolling over
+1866368_1,"Clearwater Analytics Holdings, Inc.  (CWAN)",Francisco Partners,Y,WCAS was an existing owner
+1866368_1,"Clearwater Analytics Holdings, Inc.  (CWAN)",Permira,Y,WCAS was an existing owner
+1866368_1,"Clearwater Analytics Holdings, Inc.  (CWAN)",Warburg Pincus,Y,WCAS was an existing owner
+1866368_1,"Clearwater Analytics Holdings, Inc.  (CWAN)",Welsh Carson,N,WCAS was an existing owner
+1866550_1,"Thoughtworks Holding, Inc.  (TWKS)",Apax Partners,Y,
+1868912_1,"Enfusion, Inc.  (ENFN)",Permira,N,"buyer Clearwater Analytics, a listed company"
+1868912_1,"Enfusion, Inc.  (ENFN)",Warburg Pincus,N,"buyer Clearwater Analytics, a listed company"
+1868912_1,"Enfusion, Inc.  (ENFN)",Welsh Carson,N,"buyer Clearwater Analytics, a listed company"
+1874944_1,"Vacasa, Inc.  (VCSA)",Silver Lake,N,buyer Casago; Silver Lake rolled over
+1880661_1,"TPG Inc.  (TPG, TPGXL)",TPG,N,TPG itself was the acquirer
+1889539_1,"Corebridge Financial, Inc.  (CRBD, CRBG)",Blackstone,N,merger of two insurers
+1889956_1,"OneStream, Inc.  (OS)",General Atlantic,Y,bought by Hg with General Atlantic as co-investor; KKR was the seller
+1889956_1,"OneStream, Inc.  (OS)",KKR,N,bought by Hg with General Atlantic as co-investor; KKR was the seller
+1910851_1,R1 RCM Inc. /DE  (RCM),Clayton Dubilier & Rice,Y,New Mountain was a shareholder with a rival proposal
+1910851_1,R1 RCM Inc. /DE  (RCM),New Mountain Capital,N,New Mountain was a shareholder with a rival proposal
+1997350_1,Accelerant Holdings  (ARX),Thoma Bravo,Y,
+20232_1,ChyronHego Corp,Nordic Capital,N,
+20232_1,ChyronHego Corp,Vector Capital,Y,
+21510_1,COHERENT INC,Bain Capital,N,buyer II-VI; Bain financed the buyer
+225051_1,ARDEN GROUP INC,TPG,Y,
+225648_1,COVANTA HOLDING CORP,EQT,Y,
+26076_1,CUBIC CORP /DE/,Blackstone,N,Blackstone backed a rival bid; KKR units were lenders
+26076_1,CUBIC CORP /DE/,Elliott / Evergreen Coast,Y,Blackstone backed a rival bid; KKR units were lenders
+26076_1,CUBIC CORP /DE/,KKR,N,Blackstone backed a rival bid; KKR units were lenders
+26076_1,CUBIC CORP /DE/,Veritas Capital,Y,Blackstone backed a rival bid; KKR units were lenders
+311657_1,PRE PAID LEGAL SERVICES INC,Cerberus,N,buyer was MidOcean; Cerberus only appears in the background
+317771_1,TELLABS INC,Marlin Equity,Y,
+32166_1,ELECTRO RENT CORP,Platinum Equity,Y,
+34151_1,JO-ANN STORES INC,Leonard Green,Y,
+350832_1,AMERICAN PACIFIC CORP,H.I.G. Capital,Y,
+351817_2,"SILVERBOW RESOURCES, INC.",KKR,N,merger with Crescent Energy
+351834_1,SunOpta Inc.  (STKL),KKR,A,"bought by Refresco, a KKR company"
+35214_1,FERRO CORP,American Securities,A,"bought by Prince, an American Securities company"
+353020_1,Aegion Corp,New Mountain Capital,Y,
+353569_1,QUIDEL CORP /DE/,Carlyle,N,merger with Ortho; Carlyle was a shareholder
+355999_1,ESSENDANT INC,Sycamore Partners,A,"bought by Staples, a Sycamore company"
+36047_1,"CORELOGIC, INC.",Insight Partners,Y,
+36047_1,"CORELOGIC, INC.",Stone Point Capital,Y,
+39677_1,"AV Homes, Inc.",TPG,N,buyer Taylor Morrison
+39899_1,TEGNA INC  (TGNA),Apollo,A,bought by Standard General with Apollo funds as partners
+41133_1,GERBER SCIENTIFIC INC,Vector Capital,Y,
+46640_1,HEINZ H J CO,3G Capital,Y,
+52795_1,ANIXTER INTERNATIONAL INC,Clayton Dubilier & Rice,Y,"CD&R deal announced October 2019, later topped by WESCO"
+60977_1,LYDALL INC /DE/,Clearlake Capital,A,"bought by Unifrax, a Clearlake company"
+6284_1,ANALOGIC CORP,Altaris,Y,
+6314_1,ANAREN  INC,Veritas Capital,Y,
+66756_1,ALLETE INC  (ALE),Global Infrastructure Partners,Y,
+704415_1,"TIVITY HEALTH, INC.",Stone Point Capital,Y,
+708818_1,"NEXTGEN HEALTHCARE, INC.",Thoma Bravo,Y,
+710846_1,"Fushi Copperweld, Inc.",TPG,N,chairman-led buyout; TPG only expressed interest
+712515_1,ELECTRONIC ARTS INC.  (EA),Silver Lake,Y,
+713002_1,FLOW INTERNATIONAL CORP,American Industrial Partners,A,combined with an AIP portfolio company
+713425_1,"LOGILITY SUPPLY CHAIN SOLUTIONS, INC  (LGTY)",TA Associates,A,"bought by Aptean, backed by TA Associates"
+716133_1,CINCINNATI BELL INC,Ares Management,Y,"Brookfield deal announced December 2019, then topped by Macquarie with Ares as co-investor"
+716133_1,CINCINNATI BELL INC,Brookfield,Y,"Brookfield deal announced December 2019, then topped by Macquarie with Ares as co-investor"
+722723_1,"HANGER, INC.",Patient Square Capital,Y,
+724606_1,PANERA BREAD CO,JAB Holding,Y,
+7332_1,SOUTHWESTERN ENERGY CO  (SWN),Blackstone,N,company was the acquirer
+736822_1,IMMUCOR INC,TPG,Y,
+747605_1,VERAMARK TECHNOLOGIES INC,Clearlake Capital,A,bought by a Clearlake portfolio company
+748015_1,SEALY CORP,KKR,N,buyer Tempur-Pedic; KKR was the owner
+758004_1,NOVELL INC,Elliott / Evergreen Coast,A,"Novell bought by Attachmate, a company owned by the three sponsors; Elliott also committed equity"
+758004_1,NOVELL INC,Francisco Partners,A,"Novell bought by Attachmate, a company owned by the three sponsors; Elliott also committed equity"
+758004_1,NOVELL INC,Golden Gate Capital,A,"Novell bought by Attachmate, a company owned by the three sponsors; Elliott also committed equity"
+758004_1,NOVELL INC,Thoma Bravo,A,"Novell bought by Attachmate, a company owned by the three sponsors; Elliott also committed equity"
+78749_1,AGILYSYS INC  (AGYS),Marlin Equity,N,"sale of a division, the company stayed listed"
+789356_1,"CALIFORNIA PIZZA KITCHEN, INC.",Golden Gate Capital,Y,
+790070_1,EMC CORP,Silver Lake,A,"bought by Dell, owned by Michael Dell and Silver Lake"
+790703_1,TECH DATA CORP,Apollo,Y,
+790705_1,TEKELEC,Siris Capital,Y,
+791519_1,STAPLES INC,Sycamore Partners,Y,
+791770_1,"SEQUENTIAL BRANDS GROUP, INC.",Carlyle,N,company was the acquirer
+792977_1,"AMAG PHARMACEUTICALS, INC.",Apollo,A,"bought by Covis, an Apollo company"
+793044_1,"CKX, Inc.",Apollo,Y,
+808326_1,EMCORE CORP  (EMKR),Veritas Capital,N,"sale of one business, company continued"
+810509_1,NEOPROBE CORP  (NAVB),GTCR,N,sale of one business line to a GTCR portfolio company
+810689_1,BANK OF GRANITE CORP,Carlyle,N,bank merger; Carlyle invested in the acquirer
+813828_1,"Paramount Global  (PARA, PARAA)",KKR,N,merger with Skydance
+813920_1,CEC ENTERTAINMENT INC,Apollo,Y,
+816159_1,AIR METHODS CORP,American Securities,Y,
+817473_1,"AMERICAN CAPITAL, LTD",Ares Management,N,"buyer Ares Capital Corporation, a listed lender"
+819220_1,MULTI COLOR Corp,Platinum Equity,Y,
+820081_1,CAMBREX CORP,Permira,Y,
+826083_1,DELL INC,Blackstone,N,Blackstone led a rival proposal
+826083_1,DELL INC,Silver Lake,Y,Blackstone led a rival proposal
+827230_1,MICROFINANCIAL INC,Fortress Investment Group,Y,
+830524_1,CHASE CORP,KKR,Y,
+831967_1,KINETIC CONCEPTS INC,Apax Partners,Y,
+832488_1,"MAM SOFTWARE GROUP, INC.",Accel-KKR,A,"bought by Kerridge, an Accel-KKR company"
+835729_1,BMC SOFTWARE INC,Bain Capital,Y,
+835729_1,BMC SOFTWARE INC,Golden Gate Capital,Y,
+835729_1,BMC SOFTWARE INC,Insight Partners,Y,
+846876_1,PRESSTEK INC /DE/,American Industrial Partners,A,"merged into Mark Andy, an AIP company, with AIP equity"
+849706_1,ADVANCED ENVIRONMENTAL RECYCLING TECHNOLOGIES INC,H.I.G. Capital,N,buyer Oldcastle; H.I.G. was the seller
+854398_1,XRS Corp,Vista Equity Partners,A,"bought by Omnitracs, a Vista company"
+854800_1,"MICT, Inc.  (TIOG)",Brookfield,N,unrelated Brookfield name
+855612_1,ZIX CORP,Thoma Bravo,N,buyer OpenText
+855658_1,LATTICE SEMICONDUCTOR CORP  (LSCC),BC Partners,N,"text match on CBC Partners (Canyon Bridge), not BC Partners"
+859014_1,COMPUWARE CORP,Elliott / Evergreen Coast,N,Elliott was a shareholder with a voting agreement
+859014_1,COMPUWARE CORP,Thoma Bravo,Y,Elliott was a shareholder with a voting agreement
+859737_1,HOLOGIC INC  (HOLX),Blackstone,Y,
+859737_1,HOLOGIC INC  (HOLX),TPG,Y,
+86144_1,SAFEWAY INC,Cerberus,A,"bought by Albertsons, owned by a Cerberus-led group"
+863157_1,PETSMART INC,BC Partners,Y,
+866368_1,"PS BUSINESS PARKS, INC./MD",Blackstone,Y,
+866873_1,DEL MONTE FOODS CO,KKR,Y,
+867374_1,ELECTRONICS FOR IMAGING INC,Siris Capital,Y,
+868267_1,FOOD TECHNOLOGY SERVICE INC,GTCR,A,"bought by Sterigenics, a GTCR company"
+868611_1,SONIC CORP,Roark Capital,A,"bought by Inspire Brands, a Roark company"
+874016_1,JONES GROUP INC,KKR,N,KKR provided financing only
+874016_1,JONES GROUP INC,Sycamore Partners,Y,KKR provided financing only
+874214_1,ANN INC.,Golden Gate Capital,N,buyer Ascena
+874501_1,AMBAC FINANCIAL GROUP INC  (AMBC),Brookfield,N,sale of one business to an Oaktree company
+874733_1,MEDIWARE INFORMATION SYSTEMS INC,Thoma Bravo,Y,
+874761_1,AES CORP  (AES),EQT,Y,
+874761_1,AES CORP  (AES),Global Infrastructure Partners,Y,
+877890_1,CITRIX SYSTEMS INC,Elliott / Evergreen Coast,Y,
+877890_1,CITRIX SYSTEMS INC,Vista Equity Partners,Y,
+878088_1,"PAR PHARMACEUTICAL COMPANIES, INC.",TPG,Y,
+880115_1,CLAYTON WILLIAMS ENERGY INC /DE,Ares Management,N,buyer Noble Energy
+880804_1,"PREMIERE GLOBAL SERVICES, INC.",Siris Capital,Y,
+883902_1,NCI BUILDING SYSTEMS INC,Clayton Dubilier & Rice,N,company was the acquirer in a stock merger
+883902_1,NCI BUILDING SYSTEMS INC,Golden Gate Capital,N,company was the acquirer in a stock merger
+883902_2,"Cornerstone Building Brands, Inc.",Clayton Dubilier & Rice,Y,
+883980_1,FIRST DATA CORP,KKR,N,merger with Fiserv
+884382_1,PRIMEDIA INC,KKR,N,KKR was the selling majority owner
+884382_1,PRIMEDIA INC,TPG,Y,KKR was the selling majority owner
+8868_1,AVON PRODUCTS INC,Cerberus,N,merger with Natura; Cerberus was a shareholder
+887637_1,RAILAMERICA INC /DE,Carlyle,N,buyer Genesee & Wyoming; Carlyle financed the buyer
+88790_1,INTRICON CORP,Altaris,Y,
+890491_1,BARNES & NOBLE INC,Elliott / Evergreen Coast,Y,
+891024_1,"PATTERSON COMPANIES, INC.  (PDCO)",Patient Square Capital,Y,
+891106_1,STERLING FINANCIAL CORP /WA/,Thomas H. Lee Partners,N,bank merger; THL was a shareholder
+891178_1,EPICOR SOFTWARE CORP,Apax Partners,Y,
+892537_1,MANTECH INTERNATIONAL CORP,Carlyle,Y,
+894081_1,"Air Transport Services Group, Inc.  (ATSG)",Stonepeak,Y,
+897429_1,"CHICO'S FAS, INC.",Sycamore Partners,Y,
+899723_1,OM GROUP INC,Apollo,Y,
+900349_1,"PERRY ELLIS INTERNATIONAL, INC",Fortress Investment Group,N,founder buyout; Fortress provided financing
+906192_1,SRA INTERNATIONAL INC,Providence Equity,Y,
+906193_1,KEY TECHNOLOGY INC,Warburg Pincus,A,"bought by Duravant, a Warburg company"
+906326_1,RURAL/METRO CORP /DE/,Warburg Pincus,Y,
+90896_1,SKYLINE CORP  (SKY),Bain Capital,N,company was the acquirer in a stock merger
+90896_1,SKYLINE CORP  (SKY),Centerbridge,N,company was the acquirer in a stock merger
+909954_1,"KEURIG GREEN MOUNTAIN, INC.",JAB Holding,Y,
+910108_1,"LXP Industrial Trust  (LXP, LXP-PC)",Brookfield,Y,
+911583_1,STEINWAY MUSICAL INSTRUMENTS INC,Kohlberg & Company,Y,"Kohlberg deal announced 1 July 2013, later topped by Paulson"
+911635_1,ASSOCIATED ESTATES REALTY CORP,Brookfield,Y,
+912263_1,TALBOTS INC,Sycamore Partners,Y,
+912766_1,"LAUREATE EDUCATION, INC.  (LAUR)",KKR,N,asset sales; KKR was a shareholder
+913165_1,EXACTECH INC,TPG,Y,
+916459_1,GARDNER DENVER INC,KKR,Y,
+921503_1,BLYTH INC,Carlyle,Y,
+921691_1,COLE KENNETH PRODUCTIONS INC,Marlin Equity,N,founder buyout; Marlin Equities is an unrelated entity
+922717_1,CHINDEX INTERNATIONAL INC,TPG,Y,
+922863_1,QUALITY DISTRIBUTION INC,Apax Partners,Y,
+923118_1,HOME PROPERTIES INC,Lone Star Funds,Y,
+923139_1,FLUSHING FINANCIAL CORP  (FFIC),Warburg Pincus,N,bank merger with sponsor equity investment
+924717_1,SURMODICS INC  (SRDX),GTCR,Y,
+929545_2,"CONDOR HOSPITALITY TRUST, INC.",Blackstone,Y,sale of all hotels to a Blackstone affiliate
+929887_1,APOLLO EDUCATION GROUP INC,Apollo,Y,
+929994_1,ASSISTED LIVING CONCEPTS INC,TPG,Y,
+931148_1,GRAFTECH INTERNATIONAL LTD  (EAF),Brookfield,Y,
+941604_1,OUTERWALL INC,Apollo,Y,
+944148_1,"CBIZ, Inc.  (CBZ)",New Mountain Capital,A,"bought by Grant Thornton Advisors, backed by New Mountain"
+95521_1,SUPERVALU INC,Cerberus,N,"partial tender and asset purchase, not a takeover"
+95552_1,SUPERIOR INDUSTRIES INTERNATIONAL INC  (SSUP),TPG,N,lender-led recapitalisation
+98246_1,TIFFANY & CO,L Catterton,N,buyer LVMH
+98720_1,TOREADOR RESOURCES CORP,Blackstone,N,unrelated company named Blackstone Oil & Gas
+9984_1,BARNES GROUP INC  (B),Apollo,Y,
+1097264_1b,ALLOS THERAPEUTICS INC,Warburg Pincus,N,buyer Spectrum Pharmaceuticals; Warburg was a shareholder
+1492633_2b,Nielsen Holdings plc,Elliott / Evergreen Coast,Y,consortium led by Evergreen Coast (Elliott) and Brookfield
+1492633_2b,Nielsen Holdings plc,Brookfield,Y,consortium led by Evergreen Coast (Elliott) and Brookfield
+1739936_1b,MOMENTIVE GLOBAL INC.,Symphony Technology Group,Y,consortium led by STG Partners
+1818331_1b,"Sema4 Holdings Corp.  (WGS, WGSWW)",Blackstone,N,Blackstone was a shareholder; the company was the acquirer
+1820201_1b,Redbox Entertainment Inc.,Apollo,N,buyer Chicken Soup for the Soul Entertainment; Apollo was the seller
+84129_1b,RITE AID CORP  (RADCQ),Cerberus,N,"stock merger with Cerberus-owned Albertsons, shares stay listed; terminated"
+92679_1b,SPARTON CORP,Cerberus,Y,buyer vehicle owned by Cerberus funds
+98246_1b,TIFFANY & CO,L Catterton,N,buyer LVMH; L Catterton only in adviser disclosures

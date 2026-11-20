@@ -1,0 +1,18 @@
+\begin{tabular}{llrrrl}
+\toprule
+Model & Setting & AP 2014 & AP 2015 & Mean & Chosen \\
+\midrule
+Logistic & C=0.01 & 0.014 & 0.016 & 0.015 &  \\
+Logistic & C=0.1 & 0.019 & 0.017 & 0.018 & yes \\
+Logistic & C=1 & 0.015 & 0.018 & 0.017 &  \\
+Tree & depth 3 & 0.010 & 0.013 & 0.011 & yes \\
+Tree & depth 4 & 0.007 & 0.013 & 0.010 &  \\
+Tree & depth 5 & 0.008 & 0.012 & 0.010 &  \\
+Boosting & 100 trees & 0.008 & 0.018 & 0.013 &  \\
+Boosting & 200 trees & 0.009 & 0.017 & 0.013 & yes \\
+Boosting & 400 trees & 0.008 & 0.017 & 0.013 &  \\
+Network & 16 units, 30 epochs & 0.010 & 0.016 & 0.013 &  \\
+Network & 32+16 units, 30 epochs & 0.018 & 0.020 & 0.019 & yes \\
+Network & 32+16 units, 60 epochs & 0.021 & 0.017 & 0.019 &  \\
+\bottomrule
+\end{tabular}

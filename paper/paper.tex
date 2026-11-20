@@ -1,0 +1,709 @@
+% Can public data spot the next private equity buyout?
+% Course project, Advanced Data Analytics, HEC Lausanne, autumn 2026.
+%
+% The SIAM class is not part of this repository (its licence forbids distributing the
+% class file on its own). See paper/README.md. Any of the three versions below works.
+\IfFileExists{siamart251216.cls}{\documentclass[hidelinks,onefignum,onetabnum]{siamart251216}}{%
+\IfFileExists{siamart220329.cls}{\documentclass[hidelinks,onefignum,onetabnum]{siamart220329}}{%
+\documentclass[hidelinks,onefignum,onetabnum]{siamart171218}}}
+
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\setlength{\tabcolsep}{4pt}
+\graphicspath{{../figures/}{figures/}}
+
+% Every table and every number quoted in the text is written by the notebooks.
+\newcommand{\fromcode}[1]{\IfFileExists{../tables/#1.tex}{\input{../tables/#1.tex}}{\input{tables/#1.tex}}}
+\fromcode{numbers_labels}
+\fromcode{numbers_panel}
+\fromcode{numbers_models}
+\fromcode{numbers_backtest}
+
+\headers{Can public data spot the next private equity buyout?}{H. Chaplin}
+\title{Can public data spot the next private equity buyout?\thanks{Project
+for the course Advanced Data Analytics, HEC Lausanne, autumn 2026. Code and data:
+\url{https://github.com/Helio-chaplin/buyout-targets}.}}
+\author{Helio Chaplin\thanks{HEC Lausanne, University of Lausanne.}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Private equity funds take about thirty US-listed companies private every year and
+usually pay well above the last share price. I test whether data that anyone can
+download for free is enough to rank next year's targets, and whether buying the
+top-ranked shares earns that premium. The deal list comes from SEC merger filings:
+\nDeals{} buyouts announced between 2011 and October 2026, of which \nDealsListed{}
+involve one of \nSponsors{} large sponsors. Every filing flagged by a text rule was
+read. The features are thirteen ratios taken from annual reports as they were first
+filed, so no later restatement leaks into the test. Five rankers are tested
+walk-forward on the years 2016 to 2025. A ``cheap and cash-rich'' screen finds
+\hitsScreen{} real targets among its 500 yearly picks, where luck would give
+\expectedHits{}. Logistic regression finds \hitsLogit{}, no more than random picks
+from the industries that funds prefer. Gradient boosting and a small neural network
+find \hitsBoost{} and \hitsMlp{}. Most of that edge is one fact, which the models
+had to work out from the ratios: funds buy mid-sized software companies. Random
+picks of the same industry and size as the boosting list would find \kindBoost{}.
+Buying the lists did not pay. The boosting portfolio earned
+\retBoost{}\% a year against \retUniverse{}\% for the companies it was picked
+from. Two or three targets among 50 names do not move a portfolio; the industry the
+names come from does.
+\end{abstract}
+
+\begin{keywords}
+private equity, leveraged buyouts, takeover prediction, gradient boosting, neural networks, walk-forward testing
+\end{keywords}
+
+\begin{MSCcodes}
+62P05, 68T05, 91G70
+\end{MSCcodes}
+
+\section{Introduction}
+\label{sec:intro}
+Between 2011 and October 2026, \nDealsListed{} US-listed companies agreed to be
+bought by one of \nSponsors{} large private equity sponsors, or by a company that one
+of them owns. Their shareholders did well. In my test sample the targets returned
+\retTargets{}\% over the twelve months that contained the announcement, against
+\retOthers{}\% for companies that were not taken over. Anyone who could tell in
+advance which companies a buyout fund will bid for would hold a valuable list.
+
+Banks publish such lists. They are built by analysts who know the funds and the
+industries. I ask whether a model can do the job with public data alone, and I split
+the question in two. Can it rank companies so that next year's targets sit near the
+top? And if it can, does a portfolio of the top names earn more than the companies it
+was chosen from?
+
+The hard part is the data. Studies of takeovers normally use commercial databases
+for deals, prices and accounts. I use none. That choice forced three pieces of work
+that take up most of this paper: a deal list built from SEC filings and checked by
+reading them, accounting data as it stood on each date and not as it was later
+restated, and prices for shares that no longer trade.
+
+The answer to the first question is yes, with a caveat. Two non-linear models
+find about five times as many targets as luck would. Most of that edge is knowing
+the kind of company that funds buy, mid-sized software, which the models had to
+learn from the ratios. Against random picks of the same industry and size, only
+gradient boosting still does better (\hitsBoost{} hits against \kindBoost{}). The
+linear baseline does not beat its industries. The answer to the second question
+is no. The top-50 portfolios earned about what their
+universe earned. A list that holds two or three future targets is a good list and
+a poor portfolio.
+
+\section{The research question and the relevant literature}
+\label{sec:question}
+\textbf{Question 1.} On 30 June of year $t$, using only information that was public
+on that day, can a model rank listed companies so that those which announce a
+buyout by a financial sponsor in the next twelve months are near the top?
+
+\textbf{Question 2.} Does an equal-weighted portfolio of the 50 highest-ranked
+companies, held for twelve months, earn more than the universe it was picked from?
+
+\textbf{Who gets bought.} Jensen \cite{jensen1986} argued that buyouts fix one
+problem: managers of companies with steady cash flow and few good projects waste
+the cash, and debt forces them to pay it out. Lehn and Poulsen \cite{lehn1989}
+found that companies going private in the 1980s did have high free cash flow.
+Opler and Titman \cite{opler1993} added the other side of the trade-off. Debt is
+dangerous for companies that would suffer in distress, so buyout targets have low
+research spending as well as high cash flow. Bharath and Dittmar
+\cite{bharath2010} showed that companies which later go private look different
+from the day they list. Kaplan and Str\"omberg \cite{kaplan2009} survey the field.
+Axelson et al.\ \cite{axelson2013} add a warning: how much a fund borrows and pays
+depends more on credit markets than on the target. I therefore include a credit
+spread among the features.
+
+\textbf{Can it be predicted, and traded?} Palepu \cite{palepu1986} is the
+reference. He showed that the high accuracy claimed by earlier studies came from
+testing on samples with as many targets as non-targets, and that a logit model
+tested properly had little power and earned no excess return. Later work is less
+negative. Cremers, Nair and John \cite{cremers2009} find that the estimated
+probability of a takeover helps explain share returns. Brar, Giamouridis and
+Liodakis \cite{brar2009} report that a target-prediction model for Europe earned
+excess returns. None of these separates private equity buyers from trade buyers,
+and all rely on commercial data.
+
+\textbf{Machine learning.} Gu, Kelly and Xiu \cite{gu2020} show that trees and
+neural networks predict share returns better than linear models because they pick
+up interactions and curved relations. Whether that carries over to a problem with
+a few hundred positive cases is an open question, and one of the things tested
+here. With one target per hundred companies, accuracy is useless as a measure, so
+I follow Saito and Rehmsmeier \cite{saito2015} and report precision-recall.
+
+\textbf{What is new here.} The buyer is restricted to financial sponsors. All
+data is free and the deal list is published with the code. Financial statements
+are point-in-time. The test is walk-forward over ten years, and the trading test
+includes delisted shares.
+
+\section{The methodology applied}
+\label{sec:method}
+\subsection{Set-up}
+Each year has one \emph{cohort}, formed on 30 June. For company $i$ in cohort $t$
+the feature vector $x_{it}$ comes from the latest annual report filed on or before
+30 June of year $t$. The label $y_{it}$ equals 1 if a buyout of company $i$ is
+announced after 30 June $t$ and on or before 30 June $t+1$, and 0 otherwise. A
+model produces a score $s_{it}$, and only the order of the scores within a cohort
+matters.
+
+\subsection{Five rankers}
+\emph{Naive screen.} The benchmark needs no learning: the average of two
+within-year percentile ranks, EBITDA to enterprise value (cheap) and cash to assets
+(cash-rich). It stands for the list an analyst could build in a spreadsheet.
+
+\emph{Logistic regression.} $P(y_{it}=1) = 1/(1+e^{-\beta^\top x_{it}})$ with an
+$L_2$ penalty. Missing values are replaced by the median and inputs are
+standardised.
+
+\emph{Decision tree.} One small tree with at least 100 companies per leaf.
+Classes are re-weighted because targets are rare.
+
+\emph{Gradient boosting} \cite{friedman2001}. A sum of depth-3 trees, each fitted
+to the errors of the sum so far, with learning rate 0.05. I use the
+histogram-based version in scikit-learn \cite{sklearn}, which handles missing
+values itself.
+
+\emph{Neural network.} Two hidden layers of 32 and 16 ReLU units, dropout of 0.2,
+a class-weighted cross-entropy loss, trained with Adam for 30 epochs in Keras
+\cite{tensorflow}. Three networks with different random starts are averaged,
+because a single small network trained on a few hundred positives is noisy.
+
+An \emph{ensemble} averages the within-year ranks of the last three.
+
+\subsection{Settings and walk-forward testing}
+Each model has one setting to choose (penalty, depth, number of trees, layer
+sizes). I compare three values per model on cohorts 2014 and 2015 only, each
+predicted from the cohorts before it, and then freeze the choice
+(Table~S1). These two years come before every test year. Tables numbered S are in
+the supplement, \texttt{paper/supplement.pdf} in the repository.
+
+The test is walk-forward. For each $t$ from 2016 to 2025 the models are fitted on
+all cohorts before $t$ and score cohort $t$. The labels of cohort $t-1$ depend on
+deals announced up to 30 June $t$, the very day cohort $t$ is formed, so nothing
+from the future is used. Training starts with four cohorts and ends with thirteen.
+
+\subsection{Measures}
+I report the area under the precision-recall curve (PR-AUC) and under the ROC
+curve, averaged over the ten test years. The measure closest to the use case is
+the number of \emph{hits}: real targets among the $K=50$ highest-ranked companies
+of a cohort, summed over cohorts,
+\[
+H = \sum_{t=2016}^{2025} \; \sum_{i \in \mathrm{top}_K(t)} y_{it}.
+\]
+If the $K$ names were drawn at random, the hits of cohort $t$ would follow a
+hypergeometric law with population $N_t$ and $T_t$ targets, so $H$ is a sum of ten
+independent hypergeometric variables. Its exact distribution is the convolution of
+the ten laws. That gives the expected number of hits by luck, the lift (hits
+divided by that number) and a $p$-value $P(H \ge h)$. The same calculation works
+when the random names must come from the same industry groups, or the same
+industry and size, as the names a model picked. I use both as harder yardsticks.
+
+\subsection{Unsupervised methods and the trading test}
+Before any supervised model I run a principal component analysis and $k$-means on
+the standardised ratios, with $k$ chosen by the silhouette score, to see whether
+targets form a group of their own.
+
+The strategy buys the 50 highest-ranked companies of a cohort in equal amounts at
+the end of June and holds them for twelve months. A share that is delisted during
+the year is kept as cash at its last price. I compare the result with the
+equal-weighted universe, with the naive screen, with 5,000 random 50-stock
+portfolios per year, and with two index funds. Ten yearly excess returns allow a
+$t$-test, but a weak one.
+
+\section{The data set: its source, and how it was cleaned}
+\label{sec:data}
+Everything comes from four free sources: SEC EDGAR (filings, XBRL financial data,
+fails-to-deliver files), FRED (credit spread), Kenneth French's data library
+(industry definitions) and Yahoo Finance (prices of shares that still trade).
+
+\subsection{Deal labels}
+There is no free list of private equity buyouts, so I built one.
+
+\emph{Search.} A company that is being bought files a merger proxy (forms DEFM14A,
+PREM14A, DEFM14C, PREM14C) or, in a tender offer, a Schedule 14D-9. EDGAR full-text
+search returned \nSearchHits{} hits for the names of \nSponsors{} sponsors and for
+the phrase ``equity commitment'' in these forms between January 2011 and October
+2026. Filings by the same company less than 540 days apart count as one candidate
+deal. When a second definitive filing follows more than 120 days after the first
+(a deal fails, another buyer comes), it is a candidate of its own. That gives
+\nCandidates{} candidates, and one document is read for each.
+
+\emph{Text rule.} Most hits are noise. Blackstone is named in hundreds of filings
+as a lender, a shareholder or a line in a table of comparable deals. A rule reads
+each filing sentence by sentence and counts, for each sponsor, the roles in which
+its name appears: next to the buyer's shell company (``Parent is an affiliate
+of''), defined as ``the Sponsor'', next to an equity commitment, or as holder,
+lender or adviser. It marks each of the \nPairs{} filing-sponsor pairs as buyer,
+unsure, blank-cheque merger or not involved.
+
+\emph{Reading.} All \nPairsRead{} pairs marked buyer or unsure, in \nDealsRead{}
+filings, were then read and coded: the sponsor's funds are the buyer (Y), the buyer
+is a company the sponsor owns (A), or neither (N). The rule was right for
+\ruleBuyerShare{}\% of its ``buyer'' pairs and \ruleUnsureShare{}\% of its
+``unsure'' pairs. A second pass went through \nSecondPass{} further filings: all
+others that look like a buyout (a cash deal with equity-commitment or guarantee
+wording, or a sponsor named three times) and all second transactions. It found
+\nSecondPassFound{} more pairs, mostly in short tender-offer statements that name
+the fund once, so the rule alone would have caught \ruleRecall{}\% of the
+accepted pairs. The second pass also recorded buyouts by sponsors that are not on
+my list and by management. The reading was
+done with an AI assistant (\cref{sec:tools}), and every decision is stored with a
+one-line reason in \texttt{data/review}.
+
+The result is \nDeals{} deals (\cref{fig:deals}): \nDealsFund{} by a listed
+sponsor's own funds, \nDealsPortfolio{} by a company owned by a listed sponsor,
+\nDealsOther{} by other financial sponsors and \nDealsMgmt{} by management or
+founders. \topSponsor{} leads with \topSponsorDeals{} deals. The announcement date
+is the date of the merger agreement printed in the filing, found for
+\shareAgreementDate{}\% of deals; otherwise the first filing date minus 30 days.
+
+\begin{figure}[tbhp]
+\centering
+\includegraphics[width=0.7\textwidth]{fig1_deals_per_year}
+\caption{Buyouts of US-listed companies by year of announcement and type of buyer.
+Source: SEC merger filings, own classification.}
+\label{fig:deals}
+\end{figure}
+
+\subsection{Financial statements as first reported}
+The SEC publishes every number that companies tag in their reports. The handy
+interface returns the latest version of each number. That is a trap for a
+backtest: \restateSmall{}\% of the revenue figures in my data were shown with a
+number at least 1\% different in a later annual report, and \restateBig{}\%
+changed by more than 5\%. I therefore downloaded the full history of
+\nCompaniesXbrl{} companies and kept, for each number, the value from the first
+annual report that contained it, with that report's filing date.
+
+For each 30 June the code takes the latest fiscal year whose report had been
+filed by then and uses only numbers filed by then. The median report is
+\reportAgeMedian{} days old on the formation date. Companies tag the same item in
+different ways, so each item has fallbacks: operating profit is the tagged figure
+(present for \shareOpIncomeTagged{}\% of company-years), else profit before tax
+plus interest. Debt is the largest of the totals that can be built without double
+counting.
+
+\subsection{Universe and labels}
+\Cref{tab:universe} shows the filters. Financial firms are out because their
+balance sheets mean something else. The public float, the market value of shares
+not held by insiders, comes from the cover page of the annual report. A company
+with a takeover already announced is in play and is dropped. That leaves
+\nPanelRows{} company-years in cohorts 2012 to 2025, between \firmsPerCohortMin{}
+and \firmsPerCohortMax{} companies per year (Table~S2).
+
+\begin{table}[tbhp]
+\caption{From all company-years with a recent annual report to the universe
+(cohorts 2012 to 2026).}
+\label{tab:universe}
+\centering\small
+\fromcode{universe_steps}
+\end{table}
+
+The main label counts a deal when the buyer is a listed sponsor's fund or a company
+it owns: \nTargetsPe{} targets, \baseRatePe{}\% of company-years. Three other labels
+serve as checks: own funds only (\nTargetsFund{}), any sponsor or management
+(\nTargetsBroad{}), and any completed takeover (\nTargetsAny{}), the last taken from
+the full list of merger filings followed by a delisting.
+
+\subsection{Features}
+Thirteen ratios (\cref{fig:profile}, left), the credit spread and eleven industry
+dummies. Size: log assets and log public float. Balance sheet: debt, cash and
+fixed assets over assets. Profit and cash: EBITDA margin, operating profit over
+assets, free cash flow over assets. Needs: capital spending and research over
+sales, sales growth. Price: book to market and EBITDA over enterprise value, both
+using the public float. Each ratio is cut at the 1st and 99th percentile of its
+cohort. At most \maxMissingRatio{}\% of a ratio is missing. The credit spread is
+Moody's Baa yield minus the 10-year Treasury yield, averaged over June.
+
+\subsection{Prices, including shares that no longer trade}
+Yahoo Finance drops a share when it is delisted, and a buyout target is delisted
+by definition. The SEC publishes twice a month every share with a failed
+delivery, with its closing price, and nearly every listed share appears at least
+once a month. I kept the last price of each month from June 2014 on. The link from
+company to share is the CUSIP number printed on a Schedule 13G or 13D about the
+company, accepted only if its check digit is right. For companies with both sources the two twelve-month
+returns have a correlation of \checkCorr{} and \checkWithinTwenty{}\% lie within
+20 points of each other (\checkN{} company-years). The SEC prices ignore dividends
+and splits, which is the main weakness of this data. With both sources a return
+exists for \retCoverage{}\% of company-years and \retCoverageTargets{}\% of
+targets (Table~S8).
+
+\subsection{Differences from the proposal}
+The sponsor list grew from about 40 to \nSponsors{} names and three more form
+types were searched, to catch more deals. Deals run to October 2026, not 2024. The
+proposal said the labels would be checked by hand. They were checked by reading
+the filings, but the reading was done by an AI assistant (\cref{sec:tools}).
+% HELIO: once you have checked data/review/spot_check_sample.csv yourself, add one
+% sentence here with your result, for example: "I then checked a random sample of
+% 25 deals against the filings myself and found no error."
+Two pieces of work were not in the proposal and were needed to keep the test
+honest: the point-in-time statements and the prices of delisted shares. For the
+credit spread I use the Baa spread, because FRED now serves the high-yield spread
+for three years only.
+
+\section{The implementation}
+\label{sec:implementation}
+The repository has five notebooks, one per stage, and one module.
+\texttt{01\_get\_data} downloads the raw files, \texttt{02\_labels} builds the deal
+list from the filing extracts and the stored decisions, \texttt{03\_panel} builds
+features, universe and labels, \texttt{04\_models} runs the walk-forward test, and
+\texttt{05\_backtest} computes returns and portfolios. Shared code sits in
+\texttt{code/helpers.py}: the SEC client, the text rule, the point-in-time
+builder, the walk-forward loop, the measures and the network class. Each notebook
+reads only files and writes only files, so any stage can be run alone.
+
+A fresh download takes about four hours, because the SEC limits automated
+requests. The downloaded files are in the repository, and with them all five
+notebooks run in about seven minutes on two cores. Every table in this paper is a
+file written by a notebook, and so is every result quoted in the text: the
+notebooks write them as \LaTeX{} commands. The software is Python with pandas,
+scikit-learn \cite{sklearn} and TensorFlow \cite{tensorflow}.
+
+Four things went wrong on the way and shaped the design. The first text rule
+looked for a sponsor's name near the word ``affiliate'' and was right three times
+out of four: it took sellers and shareholders for buyers. Counting roles sentence
+by sentence fixed most of that, and reading fixed the rest. Name matching also
+needed care. ``KKR'' matched Accel-KKR, a different firm, and ``TPG'' matched
+Thomas Properties Group. Second, my first panel used the latest version of each
+accounting number, which a test on restatements exposed. Third, the first
+backtest had no prices for the very companies it was about. Fourth, a check of
+well-known buyouts against my list showed that Nielsen's sale to Elliott and
+Brookfield in 2022 was missing. It hid behind an earlier filing of the same
+company, the sale of a division. Second filings became candidates after that.
+
+One check guards the test itself. I shuffled the labels among the companies of
+each cohort and ran the boosting model again, \placeboRuns{} times. A leak or a
+counting error would let it ``find'' targets that do not exist. It found
+\placeboHits{} of them on average in its top 50 lists (between \placeboMin{} and
+\placeboMax{}), where luck gives \placeboExpected{}, with a mean ROC-AUC of
+\placeboAuc{}.
+
+\section{Results}
+\label{sec:results}
+\subsection{Targets do not form a group of their own}
+\Cref{fig:profile} compares targets with other companies. On average targets are
+smaller, hold fewer fixed assets, grow more slowly and spend less on research,
+and they have higher margins and free cash flow. That is the picture drawn by
+Jensen and by Opler and Titman, but the differences are small: none exceeds 0.3
+standard deviations. The right panel shows what an average hides. Buyouts are
+rare among the smallest companies, peak in size group \sizePeakGroup{} of ten
+(median float \$\sizePeakFloat{} million, target rate \sizeRatePeak{}\%) and
+almost vanish among the largest (\sizeRateHigh{}\%).
+
+\begin{figure}[tbhp]
+\centering
+\includegraphics[width=0.92\textwidth]{fig2_targets_vs_others}
+\caption{Left: mean of each ratio for targets minus the mean for other companies,
+in standard deviations. Right: share of companies that become a target within a
+year, by size group. Cohorts 2012 to 2025.}
+\label{fig:profile}
+\end{figure}
+
+Industry matters as much (Table~S3). The group that holds software,
+computers and chips has a target rate of \rateTopIndustry{}\% and supplies
+\shareTargetsTopIndustry{}\% of all targets with \shareRowsTopIndustry{}\% of the
+company-years. Health care has \rateHealth{}\%, and energy had \nTargetsEnergy{}
+targets in fourteen years.
+
+The first two principal components carry \pcaTwo{}\% of the variance, and targets
+sit inside the cloud of ordinary companies (\cref{fig:pca}). The silhouette score
+is nearly flat in $k$. With its best value, $k=\nClusters$, the target rate
+ranges from \worstClusterLift{} to \bestClusterLift{} times the average across
+clusters (Table~S4). Clusters tell where targets are \emph{not}: the
+loss-making, research-heavy group. They do not tell where they are.
+
+\begin{figure}[tbhp]
+\centering
+\includegraphics[width=0.54\textwidth]{fig3_pca}
+\caption{Company-years on the first two principal components of the thirteen
+ratios. Grey: a random sample of 4,000 non-targets. Blue: all targets.}
+\label{fig:pca}
+\end{figure}
+
+\subsection{Ranking: two models find targets}
+\Cref{tab:models} holds the main result. Over ten test years each model names 500
+companies, and luck would give \expectedHits{} targets. The naive screen finds
+\hitsScreen{}. Funds did not buy what looks cheap and cash-rich on paper.
+Logistic regression finds \hitsLogit{} ($p=\pLogit$). Gradient boosting finds
+\hitsBoost{} and the neural network \hitsMlp{}, a lift of \liftBoost{} and
+\liftMlp{}; the probability of such counts by luck is below one in a thousand.
+A hit rate of about 5\% is far from a sure thing. It means two or three real
+targets per list of 50. Table~S12 names the ones the ensemble found.
+
+\begin{table}[tbhp]
+\caption{Walk-forward test, cohorts 2016 to 2025 (\nTestRows{} company-years,
+\nTestTargets{} targets). PR-AUC and ROC-AUC are averages over the ten years.
+Hits: real targets among the 50 top-ranked names of each year, summed over years
+(tied scores of the tree are shared out). The last three columns give the hits
+expected from random picks and, in brackets, the probability that such picks do
+at least as well as the model. By luck: picks from the whole universe. Same
+industry: from the industry groups of the model's picks. Same kind: from the same
+industry group and size fifth, with software counted as a group of its own.}
+\label{tab:models}
+\centering\footnotesize
+\fromcode{model_results}
+\end{table}
+
+\emph{How much of this is industry and size?} Most of it. The last two columns
+of \cref{tab:models} replace each model's picks by random companies of the same
+sort. The first keeps the industry group. Logistic regression fails already here:
+its \hitsLogit{} hits are what random picks from the same industries would give
+(\sameIndLogit{}, $p=\pIndLogit$). It has learned which industries funds like and
+little else. Boosting and the network pass easily.
+
+The second yardstick is stricter. The industry groups are coarse: software and
+data services (SIC 7370 to 7374) are \softShareRows{}\% of the test sample and
+supply \softShareTargets{}\% of its targets, and targets are mid-sized. Random
+picks from the same industry group and the same size fifth as the boosting list,
+with software counted as a group of its own, would find \kindBoost{} targets. The
+model finds \hitsBoost{} ($p=\pKindBoost$). The network finds \hitsMlp{} against
+\kindMlp{} ($p=\pKindMlp$), which chance can produce. So most of the edge is one
+fact: funds buy mid-sized software companies. The models were not given it. Their
+industry input has no software group, so they had to recognise these companies by
+their ratios, each year from past deals only. Beyond that fact only boosting shows
+skill, and not much.
+
+The ROC-AUC hides all this. Logistic regression reaches \aucLogit{}, the same as
+boosting (\aucBoost{}). It orders the bulk of companies sensibly and fails at the
+very top of the list, the only place that matters to an investor.
+\Cref{fig:gains} shows it: the curves separate in the first tenth of the ranking
+and merge after that.
+
+\begin{figure}[tbhp]
+\centering
+\includegraphics[width=0.66\textwidth]{fig4_gains}
+\caption{Share of all targets found within the best-ranked $x$ per cent of
+companies, pooled over the test cohorts 2016 to 2025.}
+\label{fig:gains}
+\end{figure}
+
+\subsection{What the models learned}
+Size explains the gap between the linear and the non-linear models. The logistic
+coefficients (\cref{fig:importance}, left) say: higher margins and free cash flow,
+fewer fixed assets, slower growth, and a smaller float. (The two profit measures
+are close substitutes, so their opposite signs should not be read one by one.) A
+straight line in size sends the model to small companies: the median float of its
+picks is \$\floatPicksLogit{} million, and \smallPicksLogit{}\% of them come from
+the two smallest size groups, where buyouts are rare (Table~S6). Real
+targets have a median float of \$\floatTargets{} million. Boosting and the network
+pick companies of \$\floatPicksBoost{} and \$\floatPicksMlp{} million. A buyout
+fund needs a company large enough to be worth the work and small enough to
+finance. A linear score cannot say ``in between''. A tree can.
+
+\begin{figure}[tbhp]
+\centering
+\includegraphics[width=0.92\textwidth]{fig5_importance}
+\caption{Left: coefficients of the logistic regression fitted on cohorts 2012 to
+2024, per standard deviation of each ratio. Right: fall in ROC-AUC when one input
+of the boosting model is shuffled within a test year, averaged over test years.}
+\label{fig:importance}
+\end{figure}
+
+\subsection{Robustness checks}
+\emph{Other definitions of a target} (\cref{tab:labels}). With the narrower label,
+a sponsor's own funds only, boosting does better still (lift \liftFundBoost{}).
+With any sponsor or management its lift is \liftBroadBoost{}, and for takeovers of
+any kind \liftAnyBoost{}. The models have learned what a buyout fund looks for,
+and that is not what a trade buyer looks for.
+
+\emph{Before and after 2020.} The test years cover cheap money, the pandemic and
+the rate rises that followed. Boosting finds \hitsEarlyBoost{} targets in 2016 to
+2019, where luck gives \expectedEarly{}, and \hitsLateBoost{} in 2020 to 2025,
+where luck gives \expectedLate{} (Tables~S5 and~S7).
+
+\begin{table}[tbhp]
+\caption{The walk-forward test repeated with other definitions of a target. The
+first definition is the main label. Rate: share of company-years that are targets.
+Hits and lift as in \cref{tab:models}.}
+\label{tab:labels}
+\centering\footnotesize
+\fromcode{robustness_labels}
+\end{table}
+
+\subsection{Trading: the lists did not pay}
+\Cref{tab:backtest} and \cref{fig:backtest} give the result of buying the top 50
+names each June (year by year in Table~S9). The boosting portfolio earned \retBoost{}\% a year on average,
+the network \retMlp{}\% and the universe \retUniverse{}\%. The ensemble did a
+little better (\excessEnsemble{} points, $t=\tEnsemble$), which is noise: with ten
+observations a $t$-statistic has to pass 2.3. The only significant number in the
+table belongs to the naive screen, and it has the wrong sign ($t=\tScreen$).
+
+\begin{table}[tbhp]
+\caption{Equal-weighted portfolios of the 50 top-ranked names, formed each 30 June
+from 2016 to 2025 and held twelve months. Mean and standard deviation (S.d.) of the
+ten yearly returns in per cent. \$1 becomes: value in June 2026 of \$1 invested in
+June 2016. Excess: mean return minus that of the universe, with its $t$-statistic.
+Ahead: years with a return above the universe. Beats random: share of 5,000 random
+ten-year strategies (50 random names a year from the universe) that earned less.}
+\label{tab:backtest}
+\centering\footnotesize
+\fromcode{backtest_summary}
+\end{table}
+
+\begin{figure}[tbhp]
+\centering
+\includegraphics[width=0.72\textwidth]{fig6_backtest}
+\caption{Value of \$1 invested on 30 June 2016. The grey band covers the 5th to
+95th percentile of random 50-stock portfolios from the same universe.}
+\label{fig:backtest}
+\end{figure}
+
+Two things explain why finding targets did not turn into money.
+
+\emph{Too few hits.} Targets returned \retTargets{}\% in the year of their
+announcement, and companies that were not taken over \retOthers{}\%. A portfolio in which
+\hitsBoost{} of 500 names earn that gap gains less than one point a year. In fact the hits of
+the boosting model returned \hitReturnBoost{}\%, less than the average target,
+and its other picks \restReturnBoost{}\% (Table~S10).
+
+\emph{One industry.} \softShareBoost{}\% of the boosting picks are software and
+data-service companies, against \softShareUniverse{}\% of the universe. That is
+where the sponsors on my list shop, and the model learned it. The return of the
+portfolio is therefore the return of mid-sized software, whatever the model knows
+about targets. Through June 2025 this helped: the boosting portfolio was ahead of
+the universe by \excessBoostExLast{} points a year. In the last test year software
+shares returned \softLastYear{}\% on average and chip makers \chipsLastYear{}\%
+(the median chip maker \chipsLastYearMedian{}\%). The universe gained
+\lastYearUniverse{}\%, the boosting portfolio \lastYearBoost{}\%, and nine years
+of lead were gone. Measured against companies with the same two-digit SIC code,
+the excess return of the boosting picks is \indExcessBoost{} points a year, which
+is noise again ($t=\indTBoost$, Table~S11).
+
+\subsection{Limits}
+The market value in my features is up to a year old, because the public float is
+measured at mid-year and reported with the annual report. A recent fall in the
+share price, a classic trigger for a bid, is invisible to the models. Returns of
+delisted shares come from prices without dividends, and a split that less than
+triples the price goes unnoticed. Shares that vanish without a takeover
+(\nVanished{} company-years) are kept at their last price; taking a further 30\%
+off them, the correction proposed by Shumway \cite{shumway1997}, moves the
+boosting portfolio's excess return to \harshBoost{} points. The deal list only
+contains what a filing says, so a buyout by a sponsor-owned company whose filing
+does not name the sponsor is missed. Industry codes are today's, not those of the
+formation date. Software buyouts marked these ten years, and a model that has
+learned this will be wrong when funds turn elsewhere. And ten test years with some
+twenty targets each are a small sample for any claim about models.
+
+\section{Conclusion}
+\label{sec:conclusion}
+Public data is enough to say where private equity will not shop, and to tilt the
+odds on where it will. A list of 50 names from the boosting model or the network
+holds two or three future targets, where a blind list holds half of one. Most of
+that edge is one fact, which the models found in the ratios without being told:
+funds buy mid-sized software companies. A list drawn blindly from companies of
+that industry and size holds almost two targets, and only the boosting model does
+better. The linear model misses the fact, because ``mid-sized'' is something a
+linear score cannot express.
+
+A list is not a portfolio, though. To trade on it one would have to hold many
+names across industries and hedge the rest, and then two extra targets a year are
+worth less than a point. I would rather use it the way a deal team would: as a
+shortlist for work that public accounts cannot do. Two additions would sharpen it.
+Share prices at the formation date would show which candidates have just become
+cheap. Ownership data would show where an activist or a founder is ready to
+sell. One test costs nothing: cohort 2026 is ranked in the repository (\nLive{}
+companies), and its outcome will be known on 30 June 2027.
+
+\appendix
+\section{Declaration of tools used}
+\label{sec:tools}
+\textbf{Claude (Anthropic), an AI assistant}, used through the Claude app between
+September and November 2026 (model identifier shown by the app:
+\texttt{claude-fable-5-2}). It was used for the following.
+\begin{itemize}
+\item \emph{Design.} Checking that the data sources exist and are sufficient, and
+proposing the label design, the point-in-time data and the walk-forward test. The
+topic, the restriction to free data and the choice of a new trading strategy were
+my decisions.
+\item \emph{Code.} The assistant wrote \texttt{code/helpers.py} and the five
+notebooks at my request: the SEC download functions, the text rule, the feature
+construction, the models, the evaluation and the figures. No code was copied from
+other repositories. Each file states this at the top.
+\item \emph{Labels.} The assistant read the extracts of every filing flagged by
+the text rule, went through the filings of the second pass, and assigned the codes,
+each with a one-line reason. These are stored in
+\texttt{data/review/decisions.csv} and \texttt{data/review/tail.csv}. A random
+sample of 25 deals with links to the filings is stored in
+\texttt{data/review/spot\_check\_sample.csv} so that the classification can be
+checked independently.
+% HELIO: add here what your own check of that sample found.
+\item \emph{Text.} The assistant drafted this paper from the outputs of the
+notebooks, under my direction.
+% HELIO: if you rewrite parts yourself, say so here ("I revised sections ...").
+\end{itemize}
+
+\textbf{Python packages}: pandas and NumPy (data handling), scikit-learn (logistic
+regression, tree, boosting, PCA, $k$-means, measures), TensorFlow/Keras (neural
+network), SciPy (hypergeometric distribution), Matplotlib (figures), requests and
+yfinance (downloads), Jupyter (notebooks).
+
+\textbf{Data services}: SEC EDGAR full-text search, XBRL and fails-to-deliver
+files; FRED; Kenneth French's data library; Yahoo Finance.
+
+\textbf{Typesetting}: \LaTeX{} with the SIAM article class.
+
+\begin{thebibliography}{99}
+
+\bibitem{axelson2013}
+{\sc U. Axelson, T. Jenkinson, P. Str\"omberg, and M. S. Weisbach}, {\em Borrow
+cheap, buy high? The determinants of leverage and pricing in buyouts}, J. Finance,
+68 (2013), pp.~2223--2267.
+
+\bibitem{bharath2010}
+{\sc S. T. Bharath and A. K. Dittmar}, {\em Why do firms use private equity to opt
+out of public markets?}, Rev. Financ. Stud., 23 (2010), pp.~1771--1818.
+
+\bibitem{brar2009}
+{\sc G. Brar, D. Giamouridis, and M. Liodakis}, {\em Predicting European takeover
+targets}, Eur. Financ. Manag., 15 (2009), pp.~430--450.
+
+\bibitem{cremers2009}
+{\sc K. J. M. Cremers, V. B. Nair, and K. John}, {\em Takeovers and the
+cross-section of returns}, Rev. Financ. Stud., 22 (2009), pp.~1409--1445.
+
+\bibitem{friedman2001}
+{\sc J. H. Friedman}, {\em Greedy function approximation: a gradient boosting
+machine}, Ann. Statist., 29 (2001), pp.~1189--1232.
+
+\bibitem{gu2020}
+{\sc S. Gu, B. Kelly, and D. Xiu}, {\em Empirical asset pricing via machine
+learning}, Rev. Financ. Stud., 33 (2020), pp.~2223--2273.
+
+\bibitem{jensen1986}
+{\sc M. C. Jensen}, {\em Agency costs of free cash flow, corporate finance, and
+takeovers}, Amer. Econ. Rev., 76 (1986), pp.~323--329.
+
+\bibitem{kaplan2009}
+{\sc S. N. Kaplan and P. Str\"omberg}, {\em Leveraged buyouts and private equity},
+J. Econ. Perspect., 23 (2009), pp.~121--146.
+
+\bibitem{lehn1989}
+{\sc K. Lehn and A. Poulsen}, {\em Free cash flow and stockholder gains in going
+private transactions}, J. Finance, 44 (1989), pp.~771--787.
+
+\bibitem{opler1993}
+{\sc T. Opler and S. Titman}, {\em The determinants of leveraged buyout activity:
+free cash flow vs.\ financial distress costs}, J. Finance, 48 (1993),
+pp.~1985--1999.
+
+\bibitem{palepu1986}
+{\sc K. G. Palepu}, {\em Predicting takeover targets: a methodological and
+empirical analysis}, J. Account. Econ., 8 (1986), pp.~3--35.
+
+\bibitem{sklearn}
+{\sc F. Pedregosa et al.}, {\em Scikit-learn: machine learning in Python}, J. Mach.
+Learn. Res., 12 (2011), pp.~2825--2830.
+
+\bibitem{saito2015}
+{\sc T. Saito and M. Rehmsmeier}, {\em The precision-recall plot is more
+informative than the ROC plot when evaluating binary classifiers on imbalanced
+datasets}, PLoS ONE, 10 (2015), e0118432.
+
+\bibitem{shumway1997}
+{\sc T. Shumway}, {\em The delisting bias in CRSP data}, J. Finance, 52 (1997),
+pp.~327--340.
+
+\bibitem{tensorflow}
+{\sc M. Abadi et al.}, {\em TensorFlow: a system for large-scale machine
+learning}, in Proc. 12th USENIX Symposium on Operating Systems Design and
+Implementation, 2016, pp.~265--283.
+
+\end{thebibliography}
+\end{document}

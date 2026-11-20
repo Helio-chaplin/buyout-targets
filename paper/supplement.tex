@@ -1,0 +1,103 @@
+% Supplementary tables to "Can public data spot the next private equity buyout?"
+% Compiles with plain LaTeX (no SIAM class needed): pdflatex supplement.tex
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{booktabs}
+\usepackage{float}
+\setlength{\tabcolsep}{5pt}
+\setlength{\belowcaptionskip}{5pt}
+\renewcommand{\thetable}{S\arabic{table}}
+\newcommand{\fromcode}[1]{\IfFileExists{../tables/#1.tex}{\input{../tables/#1.tex}}{\input{tables/#1.tex}}}
+\title{Supplementary tables\\[4pt]\large Can public data spot the next private equity buyout?}
+\author{Helio Chaplin}
+\date{}
+\begin{document}
+\maketitle
+\noindent Every table here is a file written by the notebooks into \texttt{tables/}.
+Tables S1 to S7 come from \texttt{03\_panel} and \texttt{04\_models}, Tables S8 to
+S11 from \texttt{05\_backtest}, Table S12 from \texttt{04\_models}.
+
+\begin{table}[H]
+\caption{Choice of settings on cohorts 2014 and 2015 (average precision), made
+before the test years.}
+\centering\small
+\fromcode{tuning}
+\end{table}
+
+\begin{table}[H]
+\caption{Companies and targets by cohort. A cohort is formed on 30 June; targets
+are deals announced in the following twelve months.}
+\centering\small
+\fromcode{cohorts}
+\end{table}
+
+\begin{table}[H]
+\caption{Buyout targets by industry group (Kenneth French's twelve groups, finance
+excluded), cohorts 2012 to 2025.}
+\centering\small
+\fromcode{industries}
+\end{table}
+
+\begin{table}[H]
+\caption{$k$-means clusters of company-years, sorted by target rate. Medians:
+EBITDA margin, cash, debt and fixed assets over assets, research over sales.}
+\centering\small
+\fromcode{clusters}
+\end{table}
+
+\begin{table}[H]
+\caption{Hits in the top 50 by test year.}
+\centering\small
+\fromcode{hits_by_year}
+\end{table}
+
+\begin{table}[H]
+\caption{Size of the 500 picks of each model, test cohorts 2016 to 2025. Size
+groups are tenths of the cohort by public float; buyouts are most frequent in
+groups 3 to 7.}
+\centering\small
+\fromcode{picks_profile}
+\end{table}
+
+\begin{table}[H]
+\caption{Hits and hits expected by luck before and after 2020.}
+\centering\small
+\fromcode{periods}
+\end{table}
+
+\begin{table}[H]
+\caption{Where the twelve-month returns come from. Returns as fractions.}
+\centering\small
+\fromcode{return_coverage}
+\end{table}
+
+\begin{table}[H]
+\caption{Yearly returns of the top-50 portfolios and benchmarks, in per cent. The
+row for a cohort is the return from 30 June of that year to 30 June of the next.}
+\centering\small
+\fromcode{backtest_by_year}
+\end{table}
+
+\begin{table}[H]
+\caption{Returns of hits and of the other picks, in per cent. Any takeover: picks
+taken over by any buyer within the year. No return: picks without a price.}
+\centering\small
+\fromcode{backtest_decomposition}
+\end{table}
+
+\begin{table}[H]
+\caption{Mean yearly return of each top-50 portfolio minus four yardsticks, in
+points: the universe; the universe with 30\% taken off shares that vanish; universe
+companies in the same size third; universe companies with the same two-digit SIC
+code (with $t$-statistic).}
+\centering\small
+\fromcode{backtest_checks}
+\end{table}
+
+\begin{table}[H]
+\caption{Targets that were in the ensemble's top 50.}
+\centering\small
+\fromcode{hits_list}
+\end{table}
+
+\end{document}

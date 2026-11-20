@@ -1,0 +1,69 @@
+sponsor,search_phrases,text_regex,note
+Thoma Bravo,Thoma Bravo,Thoma\s+Bravo,tech buyouts
+Vista Equity Partners,Vista Equity,Vista\s+Equity,tech buyouts
+Blackstone,Blackstone,Blackstone,also a lender (Blackstone Credit / GSO) and until 2015 an M&A adviser
+KKR,KKR|Kohlberg Kravis Roberts,(?<![A-Za-z-])KKR\b|Kohlberg\s+Kravis\s+Roberts,also a lender (KKR Capital Markets)
+Apollo,Apollo Global Management|Apollo Management,Apollo\s+(?:Global|Capital\s+Management|Management|Funds?|Investment\s+Fund|Natural\s+Resources|Infrastructure),bare 'Apollo' is not searched (many unrelated companies)
+Carlyle,Carlyle,Carlyle,
+TPG,TPG,\bTPG\b(?!\s+(?:LP|Pantera|Axon|Specialty)),
+Bain Capital,Bain Capital,Bain\s+Capital,also a lender (Bain Capital Credit)
+Silver Lake,Silver Lake,Silver\s+Lake,
+Advent International,Advent International,Advent\s+International,
+Warburg Pincus,Warburg Pincus,Warburg\s+Pincus,
+Hellman & Friedman,Hellman & Friedman,Hellman\s*(?:&|and|&amp;)\s*Friedman,
+Clayton Dubilier & Rice,"Clayton, Dubilier|CD&R","Clayton,?\s+Dubilier|\bCD\s*&\s*R\b|\bCD&amp;R\b",
+Francisco Partners,Francisco Partners,Francisco\s+Partners,
+Permira,Permira,Permira,
+EQT,EQT Partners|EQT AB|EQT Fund|EQT Private Capital|EQT Infrastructure,EQT\s+(?:Partners|AB|Fund|Private\s+Capital|Infrastructure|[IVX]+\b),bare 'EQT' is not searched (EQT Corporation is an energy company)
+Cerberus,Cerberus Capital,Cerberus,
+Leonard Green,Leonard Green,Leonard\s+Green,
+Golden Gate Capital,Golden Gate Capital,Golden\s+Gate\s+(?:Capital|Private\s+Equity),
+Sycamore Partners,Sycamore Partners,Sycamore\s+Partners,
+Platinum Equity,Platinum Equity,Platinum\s+Equity,
+Clearlake Capital,Clearlake Capital,Clearlake,
+Veritas Capital,Veritas Capital,Veritas\s+Capital,
+Elliott / Evergreen Coast,Evergreen Coast Capital|Elliott Investment Management|Elliott Management,Evergreen\s+Coast|Elliott\s+(?:Investment\s+)?Management|Elliott\s+Associates,mostly an activist shareholder; buyouts through Evergreen Coast
+Siris Capital,Siris Capital,Siris,
+Marlin Equity,Marlin Equity,Marlin\s+Equity,
+Stone Point Capital,Stone Point Capital,Stone\s+Point,
+GTCR,GTCR,GTCR,
+Madison Dearborn,Madison Dearborn,Madison\s+Dearborn,
+Apax Partners,Apax,\bApax\b,
+BC Partners,BC Partners,\bBC\s+Partners,
+CVC Capital Partners,CVC Capital,\bCVC\s+(?:Capital|Advisors|Fund|Growth),
+Cinven,Cinven,Cinven,
+Onex,Onex Partners|Onex Corporation,Onex,
+Brookfield,Brookfield Capital Partners|Brookfield Business Partners|Brookfield Asset Management|Brookfield Infrastructure,Brookfield,private equity and infrastructure funds
+Stonepeak,Stonepeak,Stonepeak,infrastructure
+Roark Capital,Roark Capital,Roark,
+New Mountain Capital,New Mountain Capital,New\s+Mountain,
+American Securities,American Securities LLC|American Securities Partners,American\s+Securities\s+(?:LLC|Partners),
+H.I.G. Capital,H.I.G. Capital,H\.\s?I\.\s?G\.,
+Lone Star Funds,Lone Star Funds|Lone Star Fund,Lone\s+Star\s+Funds?,
+Centerbridge,Centerbridge,Centerbridge,
+Searchlight Capital,Searchlight Capital,Searchlight,
+Genstar Capital,Genstar Capital,Genstar,
+Insight Partners,Insight Venture Partners|Insight Partners,Insight\s+(?:Venture\s+)?(?:Partners|Management),
+General Atlantic,General Atlantic,General\s+Atlantic,
+Symphony Technology Group,Symphony Technology Group,Symphony\s+Technology\s+Group|\bSTG\s+Partners,
+Thomas H. Lee Partners,Thomas H. Lee|THL Partners,Thomas\s+H\.\s+Lee|\bTHL\b,
+Welsh Carson,"Welsh, Carson","Welsh,?\s+Carson|\bWCAS\b",
+Ares Management,Ares Management,Ares\s+Management|Ares\s+Corporate\s+Opportunities,mostly a lender
+Kohlberg & Company,Kohlberg & Company|Kohlberg & Co,Kohlberg\s*(?:&|and|&amp;)\s*Co,
+KPS Capital Partners,KPS Capital,KPS\s+Capital|\bKPS\b,
+Berkshire Partners,Berkshire Partners,Berkshire\s+Partners,
+Providence Equity,Providence Equity,Providence\s+Equity,
+3G Capital,3G Capital,3G\s+Capital,
+JAB Holding,JAB Holding|JAB Holdings,JAB\s+(?:Holding|Holdings|Beech|Consumer),family investment firm that runs control buyouts
+Global Infrastructure Partners,Global Infrastructure Partners,Global\s+Infrastructure\s+Partners,infrastructure
+Nordic Capital,Nordic Capital,Nordic\s+Capital,
+Patient Square Capital,Patient Square,Patient\s+Square,
+L Catterton,L Catterton|Catterton Partners,Catterton,
+HGGC,HGGC,HGGC,
+Accel-KKR,Accel-KKR,Accel-KKR,
+TA Associates,TA Associates,TA\s+Associates,
+Vector Capital,Vector Capital,Vector\s+Capital,
+Great Hill Partners,Great Hill Partners,Great\s+Hill,
+American Industrial Partners,American Industrial Partners,American\s+Industrial\s+Partners,
+Altaris,Altaris,Altaris,healthcare
+Fortress Investment Group,Fortress Investment Group,Fortress\s+Investment,

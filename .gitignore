@@ -1,0 +1,43 @@
+# Caches, checkpoints and editor files (course requirement 4.12)
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+.vscode/
+.idea/
+
+# Development scratch files
+code/dev_*
+
+# Raw downloads that are too large, licensed, or only intermediate
+# (01_get_data.ipynb rebuilds all of them)
+data/raw/_filing_text/
+data/raw/_rate.txt
+data/raw/*.done
+data/raw/*.jsonl
+data/raw/*.csv.tmp
+data/raw/yahoo_monthly*
+data/raw/xbrl_first_reported.csv
+data/raw/xbrl_first_reported_extra*
+data/raw/cusip_map_w*.csv
+data/raw/frames_long_*
+data/review/*_raw.csv
+data/firm_years_raw.csv.gz
+
+# The SIAM class files may not be redistributed on their own (see paper/README.md)
+paper/*.cls
+paper/*.bst
+
+# LaTeX build files
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.toc
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/*.thm
+data/raw/fred_baa10y.csv

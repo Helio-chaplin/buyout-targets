@@ -1,0 +1,15 @@
+\begin{tabular}{lrrrrrrr}
+\toprule
+Strategy & Mean & S.d. & \$1 becomes & Excess & t & Ahead & Beats random \\
+\midrule
+Naive screen & 11.7 & 33.2 & 2.15 & \ensuremath{-}5.5 & \ensuremath{-}2.58 & 3 of 10 & 8\% \\
+Logistic regression & 18.8 & 36.2 & 3.63 & +1.6 & 0.31 & 6 of 10 & 77\% \\
+Decision tree & 16.5 & 32.1 & 3.41 & \ensuremath{-}0.7 & \ensuremath{-}0.40 & 5 of 10 & 56\% \\
+Gradient boosting & 16.6 & 29.3 & 3.64 & \ensuremath{-}0.7 & \ensuremath{-}0.13 & 6 of 10 & 57\% \\
+Neural network & 17.1 & 30.6 & 3.56 & \ensuremath{-}0.2 & \ensuremath{-}0.04 & 5 of 10 & 62\% \\
+Ensemble & 18.1 & 32.7 & 3.97 & +0.8 & 0.17 & 7 of 10 & 72\% \\
+Universe, equal weights & 17.3 & 29.3 & 3.82 &  &  &  & 64\% \\
+Russell 2000 fund (IWM) & 13.9 & 24.6 & 2.98 & \ensuremath{-}3.4 & \ensuremath{-}1.32 & 3 of 10 & 25\% \\
+S\&P 500 fund (SPY) & 16.1 & 13.2 & 4.19 & \ensuremath{-}1.2 & \ensuremath{-}0.20 & 6 of 10 & 52\% \\
+\bottomrule
+\end{tabular}
